@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "buildingName": "Bangunan PHTC (94.40 m x 54.55 m) — Grid As 1–14 / As A–I",
+  "rooms": [
+    {
+      "id": "l1-main-lobby",
+      "floorId": "L1",
+      "name": "Main Lobby",
+      "subtitle": "Parsial 5–6 (As 8–11 / As A–E)",
+      "position": [14.0, 1.6, -15.0],
+      "pano": "L1_main-lobby.jpg",
+      "initialView": { "yaw": 0, "pitch": 0 },
+      "links": ["l1-informasi", "l1-ruang-tunggu", "l1-igd-umum"]
+    },
+    {
+      "id": "l1-informasi",
+      "floorId": "L1",
+      "name": "Meja Informasi",
+      "subtitle": "Parsial 5 (As 8–11 / As B–E)",
+      "position": [14.0, 1.6, -6.0],
+      "pano": "L1_informasi.jpg",
+      "initialView": { "yaw": 180, "pitch": -3 },
+      "links": ["l1-main-lobby", "l1-farmasi"]
+    },
+    {
+      "id": "l1-ruang-tunggu",
+      "floorId": "L1",
+      "name": "R. Tunggu Farmasi",
+      "subtitle": "Parsial 7–8 (As 11–14 / As A–E)",
+      "position": [36.0, 1.6, -15.0],
+      "pano": "L1_ruang-tunggu.jpg",
+      "initialView": { "yaw": -90, "pitch": 0 },
+      "links": ["l1-main-lobby", "l1-farmasi"]
+    },
+    {
+      "id": "l1-farmasi",
+      "floorId": "L1",
+      "name": "Area Farmasi",
+      "subtitle": "Parsial 8 (As 11–14 / As B–E)",
+      "position": [36.0, 1.6, -4.0],
+      "pano": "L1_farmasi.jpg",
+      "initialView": { "yaw": 0, "pitch": 0 },
+      "links": ["l1-ruang-tunggu", "l1-informasi"]
+    },
+    {
+      "id": "l1-igd-umum",
+      "floorId": "L1",
+      "name": "IGD Umum",
+      "subtitle": "Parsial 1–2 (As 2–5 / As A–E)",
+      "position": [-28.0, 1.6, -15.0],
+      "pano": "L1_igd-umum.jpg",
+      "initialView": { "yaw": 90, "pitch": 0 },
+      "links": ["l1-main-lobby"]
+    },
+    {
+      "id": "l2-nurse-station",
+      "floorId": "L2",
+      "name": "Nurse Station L2",
+      "subtitle": "Area Rawat Inap Lantai 2",
+      "position": [14.0, 1.6, -8.0],
+      "pano": "L2_nurse-station.jpg",
+      "initialView": { "yaw": 0, "pitch": 0 },
+      "links": ["l2-rawat-inap"]
+    },
+    {
+      "id": "l2-rawat-inap",
+      "floorId": "L2",
+      "name": "R. Rawat Inap",
+      "subtitle": "Kamar Pasien VIP / KRIS",
+      "position": [-22.0, 1.6, -12.0],
+      "pano": "L2_rawat-inap.jpg",
+      "initialView": { "yaw": 90, "pitch": 0 },
+      "links": ["l2-nurse-station"]
+    },
+    {
+      "id": "l3-koridor-steril",
+      "floorId": "L3",
+      "name": "Koridor Steril",
+      "subtitle": "Akses Post-Op & CSSD",
+      "position": [0.0, 1.6, -8.0],
+      "pano": "L3_koridor-steril.jpg",
+      "initialView": { "yaw": 0, "pitch": 0 },
+      "links": ["l3-area-ok"]
+    },
+    {
+      "id": "l3-area-ok",
+      "floorId": "L3",
+      "name": "Area OK / Bedah",
+      "subtitle": "Ruang Operasi Lantai 3",
+      "position": [22.0, 1.6, 6.0],
+      "pano": "L3_area-ok.jpg",
+      "initialView": { "yaw": -90, "pitch": 0 },
+      "links": ["l3-koridor-steril"]
+    }
+  ]
+}
