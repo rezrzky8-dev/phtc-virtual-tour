@@ -236,25 +236,26 @@ body,
   pointer-events: auto;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 6px 14px 6px 8px;
+  gap: 5px;
+  min-height: 28px;
+  padding: 2px 8px 2px 4px;
   border-radius: 999px;
-  background: rgba(15, 23, 42, 0.86);
-  border: 2px solid var(--accent);
+  background: rgba(15, 23, 42, 0.84);
+  border: 1.5px solid var(--accent);
   color: var(--text);
-  font-size: 0.82rem;
+  font-size: 0.68rem;
   font-weight: 600;
   cursor: pointer;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
   transition: transform 0.15s ease, background 0.15s ease;
   white-space: nowrap;
 }
 
 .hotspot-pin:hover {
-  transform: translate(-50%, -50%) scale(1.06);
+  transform: translate(-50%, -50%) scale(1.1);
   background: var(--accent);
   color: #082f49;
+  z-index: 25;
 }
 
 .hotspot-pin.selected {
@@ -263,14 +264,14 @@ body,
 }
 
 .hotspot-dot {
-  width: 26px;
-  height: 26px;
+  width: 18px;
+  height: 18px;
   border-radius: 50%;
   background: var(--accent);
   color: #082f49;
   display: grid;
   place-items: center;
-  font-size: 0.75rem;
+  font-size: 0.62rem;
   font-weight: 800;
   flex-shrink: 0;
 }

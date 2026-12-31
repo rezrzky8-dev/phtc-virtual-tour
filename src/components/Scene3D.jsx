@@ -93,6 +93,8 @@ export default function Scene3D({
     scene.add(exteriorGroup);
 
     const floorsGroup = new THREE.Group();
+    const [sx, sy, sz] = TOUR_CONFIG.floorsSharedOffset || [0, 0, 0];
+    floorsGroup.position.set(sx, sy, sz);
     scene.add(floorsGroup);
 
     const floorMap = new Map();
@@ -118,14 +120,14 @@ export default function Scene3D({
 
       for (const floorCfg of TOUR_CONFIG.floors) {
         const fGroup = new THREE.Group();
-        fGroup.position.y = floorCfg.elevation;
+        // Elevasi (0, 4.2, 8.4, 13.6) sudah tertanam di dalam GLB, jadi posisi Y tetap 0
+        fGroup.position.y = 0;
         fGroup.userData = { floorId: floorCfg.id, baseElevation: floorCfg.elevation };
 
         if (floorCfg.hasModel) {
           try {
             const flrModel = await loadGlb(floorCfg.glbUrl);
             if (disposed) return;
-            applyModelTransform(flrModel, floorCfg);
             flrModel.traverse((child) => {
               if (child.isMesh) {
                 child.castShadow = true;
@@ -136,22 +138,6 @@ export default function Scene3D({
           } catch (err) {
             console.warn(`Gagal memuat ${floorCfg.glbUrl}:`, err);
           }
-        } else {
-          // Placeholder translucent slab for floors pending Phase 2 GLB
-          const [sx, sy, sz] = floorCfg.placeholderSize || [30, 0.25, 24];
-          const geo = new THREE.BoxGeometry(sx, sy, sz);
-          const mat = new THREE.MeshStandardMaterial({
-            color: floorCfg.optional ? '#475569' : '#1e3a5f',
-            transparent: true,
-            opacity: 0.42,
-            roughness: 0.7,
-          });
-          const slab = new THREE.Mesh(geo, mat);
-          const edges = new THREE.LineSegments(
-            new THREE.EdgesGeometry(geo),
-            new THREE.LineBasicMaterial({ color: '#38bdf8', transparent: true, opacity: 0.45 })
-          );
-          fGroup.add(slab, edges);
         }
 
         floorsGroup.add(fGroup);
@@ -191,11 +177,13 @@ export default function Scene3D({
       const hits = raycaster.intersectObjects(targetGroup.children, true);
       if (hits.length > 0) {
         const pt = hits[0].point;
-        const localY = TOUR_CONFIG.panorama.hotspotHeight;
+        const floorCfg = TOUR_CONFIG.floors.find((f) => f.id === curFloor);
+        const floorElev = floorCfg ? floorCfg.elevation : 0;
+        const [ox, , oz] = TOUR_CONFIG.floorsSharedOffset || [0, 0, 0];
         callbacksRef.current.onPlaceHotspot?.([
-          Number(pt.x.toFixed(2)),
-          localY,
-          Number(pt.z.toFixed(2)),
+          Number((pt.x - ox).toFixed(2)),
+          Number((floorElev + TOUR_CONFIG.panorama.hotspotHeight).toFixed(2)),
+          Number((pt.z - oz).toFixed(2)),
         ]);
       }
     };
@@ -224,14 +212,19 @@ export default function Scene3D({
       const w = container.clientWidth;
       const h = container.clientHeight;
       const { mode: curMode, activeFloorId: curFloor, rooms: curRooms } = stateRef.current;
+      const [ox, oy, oz] = TOUR_CONFIG.floorsSharedOffset || [0, 0, 0];
 
       if (curMode === 'floor') {
         const activeGroup = floorMap.get(curFloor);
-        const baseY = activeGroup ? activeGroup.position.y : 0;
+        const extraY = activeGroup ? activeGroup.position.y : 0;
         const nextPins = curRooms
           .filter((r) => r.floorId === curFloor)
           .map((room) => {
-            tempVec.set(room.position[0], baseY + room.position[1], room.position[2]);
+            tempVec.set(
+              room.position[0] + ox,
+              room.position[1] + oy + extraY,
+              room.position[2] + oz
+            );
             tempVec.project(camera);
             const visible = tempVec.z < 1;
             return {
@@ -247,8 +240,8 @@ export default function Scene3D({
       } else if (curMode === 'exploded') {
         const nextFloorPins = TOUR_CONFIG.floors.map((f) => {
           const grp = floorMap.get(f.id);
-          const y = grp ? grp.position.y : f.elevation;
-          tempVec.set(16, y + 1.2, 0);
+          const extraY = grp ? grp.position.y : 0;
+          tempVec.set(48, f.elevation + extraY + 1.2, 0);
           tempVec.project(camera);
           return {
             id: f.id,
@@ -327,7 +320,7 @@ export default function Scene3D({
         if (!grp) return;
         grp.visible = true;
         gsap.to(grp.position, {
-          y: f.elevation + idx * TOUR_CONFIG.explode.verticalGap,
+          y: idx * TOUR_CONFIG.explode.verticalGap,
           duration: 0.85,
           ease: 'power3.out',
         });
@@ -344,7 +337,7 @@ export default function Scene3D({
         if (!grp) return;
         grp.visible = f.id === activeFloorId;
         gsap.to(grp.position, {
-          y: f.elevation,
+          y: 0,
           duration: 0.7,
           ease: 'power2.out',
         });
