@@ -7,12 +7,12 @@ export const TOUR_CONFIG = {
   projectTitle: 'Virtual Tour 3D — Bangunan PHTC',
   projectSubtitle: 'Model Denah Lantai 1–3 & Atap Dak (Elevasi 0 / 4.2 / 8.4 / 13.6 m)',
 
-  // Model eksterior utama (hasil konversi & optimasi dari 3D_Exterior_Web.fbx)
+  // Model eksterior utama (hasil konversi & optimasi dari 3D_Exterior_Web.ifc dengan warna asli Revit)
   exteriorModel: {
     url: '/model.glb',
     scale: 1,
     rotationDeg: [0, 0, 0],
-    offset: [-25.5, 0, 22.5],
+    offset: [-20.7, 0, 28.4],
   },
 
   // Satu offset bersama untuk memusatkan seluruh lantai & hotspot ke titik (0, y, 0)
