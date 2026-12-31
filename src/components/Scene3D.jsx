@@ -15,6 +15,7 @@ export default function Scene3D({
   onSelectFloor,
   onSelectRoom,
   onPlaceHotspot,
+  onMoveRoomPosition,
   onLoadingChange,
 }) {
   const containerRef = useRef(null);
@@ -24,8 +25,22 @@ export default function Scene3D({
   const stateRef = useRef({ mode, activeFloorId, rooms, isEditMode, isPlacingHotspot });
   stateRef.current = { mode, activeFloorId, rooms, isEditMode, isPlacingHotspot };
 
-  const callbacksRef = useRef({ onSelectFloor, onSelectRoom, onPlaceHotspot, onLoadingChange });
-  callbacksRef.current = { onSelectFloor, onSelectRoom, onPlaceHotspot, onLoadingChange };
+  const callbacksRef = useRef({
+    onSelectFloor,
+    onSelectRoom,
+    onPlaceHotspot,
+    onMoveRoomPosition,
+    onLoadingChange,
+  });
+  callbacksRef.current = {
+    onSelectFloor,
+    onSelectRoom,
+    onPlaceHotspot,
+    onMoveRoomPosition,
+    onLoadingChange,
+  };
+
+  const dragPinRef = useRef(null);
 
   const threeRef = useRef(null);
 
@@ -37,13 +52,25 @@ export default function Scene3D({
     scene.background = new THREE.Color('#0b1120');
     scene.fog = new THREE.FogExp2('#0b1120', 0.0045);
 
-    const camera = new THREE.PerspectiveCamera(
-      48,
-      container.clientWidth / container.clientHeight,
-      0.1,
-      400
+    const getAspectAdjustedPos = (pos, target, aspect) => {
+      if (aspect >= 1) return pos;
+      const scale = Math.min(1.8, 1 / Math.max(aspect, 0.55));
+      return [
+        target[0] + (pos[0] - target[0]) * scale,
+        target[1] + (pos[1] - target[1]) * scale,
+        target[2] + (pos[2] - target[2]) * scale,
+      ];
+    };
+
+    const initAspect = container.clientWidth / Math.max(container.clientHeight, 1);
+    const camera = new THREE.PerspectiveCamera(48, initAspect, 0.1, 500);
+    camera.position.set(
+      ...getAspectAdjustedPos(
+        TOUR_CONFIG.camera.exteriorPosition,
+        TOUR_CONFIG.camera.exteriorTarget,
+        initAspect
+      )
     );
-    camera.position.set(...TOUR_CONFIG.camera.exteriorPosition);
 
     const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
@@ -59,7 +86,7 @@ export default function Scene3D({
     controls.dampingFactor = 0.07;
     controls.maxPolarAngle = Math.PI / 2 - 0.04;
     controls.minDistance = 6;
-    controls.maxDistance = 260;
+    controls.maxDistance = 340;
     controls.target.set(...TOUR_CONFIG.camera.exteriorTarget);
     controls.update();
 
@@ -158,6 +185,43 @@ export default function Scene3D({
       pointerDownPos.y = e.clientY;
     };
 
+    const raycastFloorPoint = (clientX, clientY, floorId) => {
+      const rect = renderer.domElement.getBoundingClientRect();
+      const ndc = new THREE.Vector2(
+        ((clientX - rect.left) / rect.width) * 2 - 1,
+        -((clientY - rect.top) / rect.height) * 2 + 1
+      );
+      raycaster.setFromCamera(ndc, camera);
+      const targetGroup = floorMap.get(floorId);
+      const floorCfg = TOUR_CONFIG.floors.find((f) => f.id === floorId);
+      const floorElev = floorCfg ? floorCfg.elevation : 0;
+      const [ox, , oz] = TOUR_CONFIG.floorsSharedOffset || [0, 0, 0];
+
+      if (targetGroup) {
+        const hits = raycaster.intersectObjects(targetGroup.children, true);
+        if (hits.length > 0) {
+          const pt = hits[0].point;
+          return [
+            Number((pt.x - ox).toFixed(2)),
+            Number((floorElev + TOUR_CONFIG.panorama.hotspotHeight).toFixed(2)),
+            Number((pt.z - oz).toFixed(2)),
+          ];
+        }
+      }
+
+      // Fallback: intersect horizontal plane at floor elevation
+      const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -floorElev);
+      const hitPt = new THREE.Vector3();
+      if (raycaster.ray.intersectPlane(plane, hitPt)) {
+        return [
+          Number((hitPt.x - ox).toFixed(2)),
+          Number((floorElev + TOUR_CONFIG.panorama.hotspotHeight).toFixed(2)),
+          Number((hitPt.z - oz).toFixed(2)),
+        ];
+      }
+      return null;
+    };
+
     const onPointerUp = (e) => {
       const { mode: curMode, activeFloorId: curFloor, isEditMode: editing, isPlacingHotspot: placing } =
         stateRef.current;
@@ -165,31 +229,44 @@ export default function Scene3D({
       const dist = Math.hypot(e.clientX - pointerDownPos.x, e.clientY - pointerDownPos.y);
       if (dist > 6) return; // Ignore orbit drag
 
-      const rect = renderer.domElement.getBoundingClientRect();
-      const ndc = new THREE.Vector2(
-        ((e.clientX - rect.left) / rect.width) * 2 - 1,
-        -((e.clientY - rect.top) / rect.height) * 2 + 1
-      );
-      raycaster.setFromCamera(ndc, camera);
-      const targetGroup = floorMap.get(curFloor);
-      if (!targetGroup) return;
+      const pos = raycastFloorPoint(e.clientX, e.clientY, curFloor);
+      if (pos) {
+        callbacksRef.current.onPlaceHotspot?.(pos);
+      }
+    };
 
-      const hits = raycaster.intersectObjects(targetGroup.children, true);
-      if (hits.length > 0) {
-        const pt = hits[0].point;
-        const floorCfg = TOUR_CONFIG.floors.find((f) => f.id === curFloor);
-        const floorElev = floorCfg ? floorCfg.elevation : 0;
-        const [ox, , oz] = TOUR_CONFIG.floorsSharedOffset || [0, 0, 0];
-        callbacksRef.current.onPlaceHotspot?.([
-          Number((pt.x - ox).toFixed(2)),
-          Number((floorElev + TOUR_CONFIG.panorama.hotspotHeight).toFixed(2)),
-          Number((pt.z - oz).toFixed(2)),
-        ]);
+    // Pin drag handlers (mouse & touch) in ?edit mode
+    const onWindowPointerMove = (e) => {
+      const drag = dragPinRef.current;
+      if (!drag || e.pointerId !== drag.pointerId) return;
+      const dist = Math.hypot(e.clientX - drag.startX, e.clientY - drag.startY);
+      if (!drag.active && dist > 6) {
+        drag.active = true;
+        controls.enabled = false;
+      }
+      if (drag.active) {
+        const pos = raycastFloorPoint(e.clientX, e.clientY, stateRef.current.activeFloorId);
+        if (pos) {
+          callbacksRef.current.onMoveRoomPosition?.(drag.roomId, pos);
+        }
+      }
+    };
+
+    const onWindowPointerUp = (e) => {
+      const drag = dragPinRef.current;
+      if (!drag || e.pointerId !== drag.pointerId) return;
+      dragPinRef.current = null;
+      controls.enabled = true;
+      if (!drag.active) {
+        callbacksRef.current.onSelectRoom?.(drag.roomId);
       }
     };
 
     renderer.domElement.addEventListener('pointerdown', onPointerDown);
     renderer.domElement.addEventListener('pointerup', onPointerUp);
+    window.addEventListener('pointermove', onWindowPointerMove);
+    window.addEventListener('pointerup', onWindowPointerUp);
+    window.addEventListener('pointercancel', onWindowPointerUp);
 
     // Resize handler
     const onResize = () => {
@@ -230,6 +307,7 @@ export default function Scene3D({
             return {
               id: room.id,
               name: room.name,
+              published: Boolean(room.published),
               x: (tempVec.x * 0.5 + 0.5) * w,
               y: (-tempVec.y * 0.5 + 0.5) * h,
               visible,
@@ -268,6 +346,7 @@ export default function Scene3D({
       exteriorGroup,
       floorsGroup,
       floorMap,
+      getAspectAdjustedPos,
     };
 
     return () => {
@@ -276,6 +355,9 @@ export default function Scene3D({
       window.removeEventListener('resize', onResize);
       renderer.domElement.removeEventListener('pointerdown', onPointerDown);
       renderer.domElement.removeEventListener('pointerup', onPointerUp);
+      window.removeEventListener('pointermove', onWindowPointerMove);
+      window.removeEventListener('pointerup', onWindowPointerUp);
+      window.removeEventListener('pointercancel', onWindowPointerUp);
       controls.dispose();
       renderer.dispose();
       if (renderer.domElement.parentNode === container) {
@@ -288,13 +370,14 @@ export default function Scene3D({
   useEffect(() => {
     const ctx = threeRef.current;
     if (!ctx) return;
-    const { camera, controls, exteriorGroup, floorsGroup, floorMap } = ctx;
+    const { camera, controls, exteriorGroup, floorsGroup, floorMap, getAspectAdjustedPos } = ctx;
 
     const animCamera = (pos, target) => {
+      const adjusted = getAspectAdjustedPos(pos, target, camera.aspect || 1);
       gsap.to(camera.position, {
-        x: pos[0],
-        y: pos[1],
-        z: pos[2],
+        x: adjusted[0],
+        y: adjusted[1],
+        z: adjusted[2],
         duration: 0.9,
         ease: 'power3.inOut',
       });
@@ -365,9 +448,30 @@ export default function Scene3D({
                 <button
                   key={pin.id}
                   type="button"
-                  className={`hotspot-pin ${selectedRoomId === pin.id ? 'selected' : ''}`}
-                  style={{ left: `${pin.x}px`, top: `${pin.y}px` }}
-                  onClick={() => onSelectRoom(pin.id)}
+                  className={`hotspot-pin ${selectedRoomId === pin.id ? 'selected' : ''} ${!pin.published ? 'unpublished' : ''}`}
+                  style={{
+                    left: `${pin.x}px`,
+                    top: `${pin.y}px`,
+                    cursor: isEditMode && !isPlacingHotspot ? 'grab' : 'pointer',
+                    touchAction: isEditMode ? 'none' : 'auto',
+                  }}
+                  onPointerDown={(e) => {
+                    if (isEditMode && !isPlacingHotspot) {
+                      e.stopPropagation();
+                      dragPinRef.current = {
+                        roomId: pin.id,
+                        pointerId: e.pointerId,
+                        startX: e.clientX,
+                        startY: e.clientY,
+                        active: false,
+                      };
+                    }
+                  }}
+                  onClick={() => {
+                    if (!isEditMode || isPlacingHotspot) {
+                      onSelectRoom(pin.id);
+                    }
+                  }}
                 >
                   <span className="hotspot-dot">{idx + 1}</span>
                   <span>{pin.name}</span>

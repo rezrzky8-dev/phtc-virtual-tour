@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "buildingName": "Bangunan PHTC \u2014 Model Denah",
+  "buildingName": "Bangunan PHTC — Model Denah",
   "rooms": [
     {
       "id": "l1-1",
       "floorId": "L1",
       "name": "TANGGA DARURAT",
-      "subtitle": "L1 \u2022 (74.2, -53.7)",
+      "subtitle": "L1 • (74.2, -53.7)",
       "position": [
         74.17,
         1.6,
@@ -17,13 +17,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-2",
       "floorId": "L1",
       "name": "KLINIK-2 KLINIK-1",
-      "subtitle": "L1 \u2022 (84.5, -52.9)",
+      "subtitle": "L1 • (84.5, -52.9)",
       "position": [
         84.55,
         1.6,
@@ -34,13 +35,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-3",
       "floorId": "L1",
       "name": "LOKER AL",
-      "subtitle": "L1 \u2022 (76.5, -50.9)",
+      "subtitle": "L1 • (76.5, -50.9)",
       "position": [
         76.48,
         1.6,
@@ -51,13 +53,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-4",
       "floorId": "L1",
       "name": "R. TUNGGU",
-      "subtitle": "L1 \u2022 (83.8, -49.7)",
+      "subtitle": "L1 • (83.8, -49.7)",
       "position": [
         83.79,
         1.6,
@@ -68,13 +71,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-5",
       "floorId": "L1",
       "name": "SPH KM NS",
-      "subtitle": "L1 \u2022 (76.0, -48.9)",
+      "subtitle": "L1 • (76.0, -48.9)",
       "position": [
         76.05,
         1.6,
@@ -85,13 +89,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-6",
       "floorId": "L1",
       "name": "JAN",
-      "subtitle": "L1 \u2022 (73.8, -46.9)",
+      "subtitle": "L1 • (73.8, -46.9)",
       "position": [
         73.83,
         1.6,
@@ -102,13 +107,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-7",
       "floorId": "L1",
       "name": "AIRLOCK SPH",
-      "subtitle": "L1 \u2022 (78.3, -46.8)",
+      "subtitle": "L1 • (78.3, -46.8)",
       "position": [
         78.3,
         1.6,
@@ -119,13 +125,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-8",
       "floorId": "L1",
       "name": "R. ISOLASI INFEKSIUS",
-      "subtitle": "L1 \u2022 (83.5, -45.7)",
+      "subtitle": "L1 • (83.5, -45.7)",
       "position": [
         83.55,
         1.6,
@@ -136,13 +143,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-9",
       "floorId": "L1",
       "name": "NS",
-      "subtitle": "L1 \u2022 (81.2, -43.9)",
+      "subtitle": "L1 • (81.2, -43.9)",
       "position": [
         81.15,
         1.6,
@@ -153,13 +161,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-10",
       "floorId": "L1",
       "name": "AL R. APD",
-      "subtitle": "L1 \u2022 (74.9, -43.8)",
+      "subtitle": "L1 • (74.9, -43.8)",
       "position": [
         74.88,
         1.6,
@@ -170,13 +179,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-11",
       "floorId": "L1",
       "name": "R. GANTI",
-      "subtitle": "L1 \u2022 (75.6, -41.8)",
+      "subtitle": "L1 • (75.6, -41.8)",
       "position": [
         75.57,
         1.6,
@@ -187,13 +197,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-12",
       "floorId": "L1",
       "name": "RANAP KRIS INFEKSIUS",
-      "subtitle": "L1 \u2022 (84.2, -41.0)",
+      "subtitle": "L1 • (84.2, -41.0)",
       "position": [
         84.15,
         1.6,
@@ -204,13 +215,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-13",
       "floorId": "L1",
       "name": "R. PETUGAS & PANTRY",
-      "subtitle": "L1 \u2022 (74.0, -37.9)",
+      "subtitle": "L1 • (74.0, -37.9)",
       "position": [
         74.02,
         1.6,
@@ -221,13 +233,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-14",
       "floorId": "L1",
       "name": "NS",
-      "subtitle": "L1 \u2022 (75.7, -37.2)",
+      "subtitle": "L1 • (75.7, -37.2)",
       "position": [
         75.65,
         1.6,
@@ -238,13 +251,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-15",
       "floorId": "L1",
       "name": "RANAP KRIS",
-      "subtitle": "L1 \u2022 (84.2, -33.3)",
+      "subtitle": "L1 • (84.2, -33.3)",
       "position": [
         84.15,
         1.6,
@@ -255,13 +269,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-16",
       "floorId": "L1",
       "name": "AIRLOCK",
-      "subtitle": "L1 \u2022 (75.0, -32.7)",
+      "subtitle": "L1 • (75.0, -32.7)",
       "position": [
         75.04,
         1.6,
@@ -272,13 +287,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-17",
       "floorId": "L1",
       "name": "INFEKSIUS",
-      "subtitle": "L1 \u2022 (84.1, -32.7)",
+      "subtitle": "L1 • (84.1, -32.7)",
       "position": [
         84.13,
         1.6,
@@ -289,13 +305,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-18",
       "floorId": "L1",
       "name": "TOILET WANITA",
-      "subtitle": "L1 \u2022 (68.9, -30.7)",
+      "subtitle": "L1 • (68.9, -30.7)",
       "position": [
         68.86,
         1.6,
@@ -306,13 +323,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-19",
       "floorId": "L1",
       "name": "R. RACIK",
-      "subtitle": "L1 \u2022 (74.7, -29.8)",
+      "subtitle": "L1 • (74.7, -29.8)",
       "position": [
         74.69,
         1.6,
@@ -323,13 +341,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-20",
       "floorId": "L1",
       "name": "DBD",
-      "subtitle": "L1 \u2022 (12.5, -29.1)",
+      "subtitle": "L1 • (12.5, -29.1)",
       "position": [
         12.54,
         1.6,
@@ -340,13 +359,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-21",
       "floorId": "L1",
       "name": "TOILET DIFABLE R. OBAT",
-      "subtitle": "L1 \u2022 (72.3, -28.7)",
+      "subtitle": "L1 • (72.3, -28.7)",
       "position": [
         72.34,
         1.6,
@@ -357,13 +377,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-22",
       "floorId": "L1",
       "name": "PARKIR SEPEDA TRAFO",
-      "subtitle": "L1 \u2022 (23.3, -28.6)",
+      "subtitle": "L1 • (23.3, -28.6)",
       "position": [
         23.32,
         1.6,
@@ -374,13 +395,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-23",
       "floorId": "L1",
       "name": "ANTEROOM",
-      "subtitle": "L1 \u2022 (16.8, -28.2)",
+      "subtitle": "L1 • (16.8, -28.2)",
       "position": [
         16.81,
         1.6,
@@ -391,13 +413,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-24",
       "floorId": "L1",
       "name": "JADI",
-      "subtitle": "L1 \u2022 (78.1, -28.2)",
+      "subtitle": "L1 • (78.1, -28.2)",
       "position": [
         78.07,
         1.6,
@@ -408,13 +431,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-25",
       "floorId": "L1",
       "name": "R. DOA",
-      "subtitle": "L1 \u2022 (21.6, -27.9)",
+      "subtitle": "L1 • (21.6, -27.9)",
       "position": [
         21.6,
         1.6,
@@ -425,13 +449,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-26",
       "floorId": "L1",
       "name": "R. SHOWER",
-      "subtitle": "L1 \u2022 (44.6, -27.2)",
+      "subtitle": "L1 • (44.6, -27.2)",
       "position": [
         44.6,
         1.6,
@@ -442,13 +467,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-27",
       "floorId": "L1",
       "name": "R. SHOWER",
-      "subtitle": "L1 \u2022 (46.5, -27.2)",
+      "subtitle": "L1 • (46.5, -27.2)",
       "position": [
         46.45,
         1.6,
@@ -459,13 +485,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-28",
       "floorId": "L1",
       "name": "TOILET PRIA",
-      "subtitle": "L1 \u2022 (68.7, -26.9)",
+      "subtitle": "L1 • (68.7, -26.9)",
       "position": [
         68.73,
         1.6,
@@ -476,13 +503,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-29",
       "floorId": "L1",
       "name": "R. BAHAN",
-      "subtitle": "L1 \u2022 (74.9, -26.8)",
+      "subtitle": "L1 • (74.9, -26.8)",
       "position": [
         74.89,
         1.6,
@@ -493,13 +521,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-30",
       "floorId": "L1",
       "name": "R. SAMPAH",
-      "subtitle": "L1 \u2022 (49.5, -26.7)",
+      "subtitle": "L1 • (49.5, -26.7)",
       "position": [
         49.48,
         1.6,
@@ -510,13 +539,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-31",
       "floorId": "L1",
       "name": "R. FIRE SUPRESSION",
-      "subtitle": "L1 \u2022 (53.0, -26.7)",
+      "subtitle": "L1 • (53.0, -26.7)",
       "position": [
         53.01,
         1.6,
@@ -527,13 +557,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-32",
       "floorId": "L1",
       "name": "R. SERVER R. KONTROL",
-      "subtitle": "L1 \u2022 (58.5, -26.7)",
+      "subtitle": "L1 • (58.5, -26.7)",
       "position": [
         58.54,
         1.6,
@@ -544,13 +575,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-33",
       "floorId": "L1",
       "name": "R. KONSULTASI",
-      "subtitle": "L1 \u2022 (81.2, -26.3)",
+      "subtitle": "L1 • (81.2, -26.3)",
       "position": [
         81.24,
         1.6,
@@ -561,13 +593,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-34",
       "floorId": "L1",
       "name": "SPOEL HOEK",
-      "subtitle": "L1 \u2022 (19.4, -26.3)",
+      "subtitle": "L1 • (19.4, -26.3)",
       "position": [
         19.35,
         1.6,
@@ -578,13 +611,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-35",
       "floorId": "L1",
       "name": "BAKU",
-      "subtitle": "L1 \u2022 (74.8, -26.1)",
+      "subtitle": "L1 • (74.8, -26.1)",
       "position": [
         74.84,
         1.6,
@@ -595,13 +629,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-36",
       "floorId": "L1",
       "name": "JAN",
-      "subtitle": "L1 \u2022 (71.7, -25.9)",
+      "subtitle": "L1 • (71.7, -25.9)",
       "position": [
         71.69,
         1.6,
@@ -612,13 +647,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-37",
       "floorId": "L1",
       "name": "R. TINDAKAN IGD",
-      "subtitle": "L1 \u2022 (15.4, -25.4)",
+      "subtitle": "L1 • (15.4, -25.4)",
       "position": [
         15.42,
         1.6,
@@ -629,13 +665,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-38",
       "floorId": "L1",
       "name": "R. TUNGGU FARMASI",
-      "subtitle": "L1 \u2022 (84.2, -24.5)",
+      "subtitle": "L1 • (84.2, -24.5)",
       "position": [
         84.24,
         1.6,
@@ -646,13 +683,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-39",
       "floorId": "L1",
       "name": "INFEKSIUS",
-      "subtitle": "L1 \u2022 (16.9, -24.4)",
+      "subtitle": "L1 • (16.9, -24.4)",
       "position": [
         16.86,
         1.6,
@@ -663,13 +701,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-40",
       "floorId": "L1",
       "name": "TOILET DIF",
-      "subtitle": "L1 \u2022 (21.5, -24.3)",
+      "subtitle": "L1 • (21.5, -24.3)",
       "position": [
         21.5,
         1.6,
@@ -680,13 +719,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-41",
       "floorId": "L1",
       "name": "TANGGA DARURAT",
-      "subtitle": "L1 \u2022 (9.8, -24.0)",
+      "subtitle": "L1 • (9.8, -24.0)",
       "position": [
         9.8,
         1.6,
@@ -697,13 +737,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-42",
       "floorId": "L1",
       "name": "SPOEL",
-      "subtitle": "L1 \u2022 (22.8, -22.0)",
+      "subtitle": "L1 • (22.8, -22.0)",
       "position": [
         22.78,
         1.6,
@@ -714,13 +755,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-43",
       "floorId": "L1",
       "name": "R. GANTI HOEK AL",
-      "subtitle": "L1 \u2022 (21.1, -21.9)",
+      "subtitle": "L1 • (21.1, -21.9)",
       "position": [
         21.05,
         1.6,
@@ -731,13 +773,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-44",
       "floorId": "L1",
       "name": "R. GANTI TOILET USG",
-      "subtitle": "L1 \u2022 (49.2, -21.7)",
+      "subtitle": "L1 • (49.2, -21.7)",
       "position": [
         49.24,
         1.6,
@@ -748,13 +791,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-45",
       "floorId": "L1",
       "name": "R. PETUGAS",
-      "subtitle": "L1 \u2022 (56.0, -21.3)",
+      "subtitle": "L1 • (56.0, -21.3)",
       "position": [
         55.98,
         1.6,
@@ -765,13 +809,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-46",
       "floorId": "L1",
       "name": "NS",
-      "subtitle": "L1 \u2022 (17.8, -21.2)",
+      "subtitle": "L1 • (17.8, -21.2)",
       "position": [
         17.76,
         1.6,
@@ -782,13 +827,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-47",
       "floorId": "L1",
       "name": "FCC",
-      "subtitle": "L1 \u2022 (9.7, -21.2)",
+      "subtitle": "L1 • (9.7, -21.2)",
       "position": [
         9.68,
         1.6,
@@ -799,30 +845,32 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-48",
       "floorId": "L1",
       "name": "MAMMO",
-      "subtitle": "L1 \u2022 (42.0, -21.0)",
+      "subtitle": "L1 • (42.0, -21.0)",
       "position": [
         42.02,
         1.6,
-        -21.0
+        -21
       ],
       "pano": "L1_main-lobby.jpg",
       "initialView": {
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-49",
       "floorId": "L1",
       "name": "R. UPS CT SCAN",
-      "subtitle": "L1 \u2022 (28.1, -20.7)",
+      "subtitle": "L1 • (28.1, -20.7)",
       "position": [
         28.08,
         1.6,
@@ -833,13 +881,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-50",
       "floorId": "L1",
       "name": "R. PANEL",
-      "subtitle": "L1 \u2022 (67.9, -20.5)",
+      "subtitle": "L1 • (67.9, -20.5)",
       "position": [
         67.86,
         1.6,
@@ -850,13 +899,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-51",
       "floorId": "L1",
       "name": "REKAM MEDIK",
-      "subtitle": "L1 \u2022 (84.0, -20.1)",
+      "subtitle": "L1 • (84.0, -20.1)",
       "position": [
         83.95,
         1.6,
@@ -867,13 +917,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-52",
       "floorId": "L1",
       "name": "R. KA INSTALASI",
-      "subtitle": "L1 \u2022 (13.5, -20.1)",
+      "subtitle": "L1 • (13.5, -20.1)",
       "position": [
         13.51,
         1.6,
@@ -884,13 +935,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-53",
       "floorId": "L1",
       "name": "R. OP",
-      "subtitle": "L1 \u2022 (38.2, -19.9)",
+      "subtitle": "L1 • (38.2, -19.9)",
       "position": [
         38.16,
         1.6,
@@ -901,13 +953,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-54",
       "floorId": "L1",
       "name": "C.U R. DOKTER R. PERAWAT",
-      "subtitle": "L1 \u2022 (20.2, -19.0)",
+      "subtitle": "L1 • (20.2, -19.0)",
       "position": [
         20.25,
         1.6,
@@ -918,13 +971,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-55",
       "floorId": "L1",
       "name": "R. ADM,",
-      "subtitle": "L1 \u2022 (13.5, -18.7)",
+      "subtitle": "L1 • (13.5, -18.7)",
       "position": [
         13.53,
         1.6,
@@ -935,13 +989,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-56",
       "floorId": "L1",
       "name": "R. PACS",
-      "subtitle": "L1 \u2022 (55.9, -18.6)",
+      "subtitle": "L1 • (55.9, -18.6)",
       "position": [
         55.9,
         1.6,
@@ -952,13 +1007,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-57",
       "floorId": "L1",
       "name": "DENTAL",
-      "subtitle": "L1 \u2022 (49.6, -18.5)",
+      "subtitle": "L1 • (49.6, -18.5)",
       "position": [
         49.65,
         1.6,
@@ -969,13 +1025,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-58",
       "floorId": "L1",
       "name": "KASIR",
-      "subtitle": "L1 \u2022 (13.5, -18.0)",
+      "subtitle": "L1 • (13.5, -18.0)",
       "position": [
         13.5,
         1.6,
@@ -986,13 +1043,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-59",
       "floorId": "L1",
       "name": "CT SCAN",
-      "subtitle": "L1 \u2022 (32.7, -17.6)",
+      "subtitle": "L1 • (32.7, -17.6)",
       "position": [
         32.66,
         1.6,
@@ -1003,13 +1061,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-60",
       "floorId": "L1",
       "name": "GENERAL XRAY",
-      "subtitle": "L1 \u2022 (42.1, -17.2)",
+      "subtitle": "L1 • (42.1, -17.2)",
       "position": [
         42.15,
         1.6,
@@ -1020,13 +1079,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-61",
       "floorId": "L1",
       "name": "R. OBAT",
-      "subtitle": "L1 \u2022 (13.4, -16.6)",
+      "subtitle": "L1 • (13.4, -16.6)",
       "position": [
         13.42,
         1.6,
@@ -1037,13 +1097,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-62",
       "floorId": "L1",
       "name": "NS",
-      "subtitle": "L1 \u2022 (19.9, -16.4)",
+      "subtitle": "L1 • (19.9, -16.4)",
       "position": [
         19.85,
         1.6,
@@ -1054,13 +1115,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-63",
       "floorId": "L1",
       "name": "R. BACA & KONSULTASI",
-      "subtitle": "L1 \u2022 (55.1, -16.3)",
+      "subtitle": "L1 • (55.1, -16.3)",
       "position": [
         55.12,
         1.6,
@@ -1071,13 +1133,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-64",
       "floorId": "L1",
       "name": "RESUSITASI",
-      "subtitle": "L1 \u2022 (26.5, -15.0)",
+      "subtitle": "L1 • (26.5, -15.0)",
       "position": [
         26.47,
         1.6,
@@ -1088,13 +1151,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-65",
       "floorId": "L1",
       "name": "R. TUNGGU",
-      "subtitle": "L1 \u2022 (49.2, -14.5)",
+      "subtitle": "L1 • (49.2, -14.5)",
       "position": [
         49.16,
         1.6,
@@ -1105,13 +1169,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-66",
       "floorId": "L1",
       "name": "HALL LIFT",
-      "subtitle": "L1 \u2022 (60.6, -13.7)",
+      "subtitle": "L1 • (60.6, -13.7)",
       "position": [
         60.56,
         1.6,
@@ -1122,13 +1187,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-67",
       "floorId": "L1",
       "name": "RUANG PERSIAPAN",
-      "subtitle": "L1 \u2022 (32.3, -13.6)",
+      "subtitle": "L1 • (32.3, -13.6)",
       "position": [
         32.32,
         1.6,
@@ -1139,13 +1205,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-68",
       "floorId": "L1",
       "name": "RADIOLOGI",
-      "subtitle": "L1 \u2022 (40.8, -13.6)",
+      "subtitle": "L1 • (40.8, -13.6)",
       "position": [
         40.75,
         1.6,
@@ -1156,13 +1223,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-69",
       "floorId": "L1",
       "name": "NS",
-      "subtitle": "L1 \u2022 (54.4, -13.5)",
+      "subtitle": "L1 • (54.4, -13.5)",
       "position": [
         54.39,
         1.6,
@@ -1173,13 +1241,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-70",
       "floorId": "L1",
       "name": "DBC",
-      "subtitle": "L1 \u2022 (57.5, -13.2)",
+      "subtitle": "L1 • (57.5, -13.2)",
       "position": [
         57.49,
         1.6,
@@ -1190,13 +1259,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-71",
       "floorId": "L1",
       "name": "TRIASE",
-      "subtitle": "L1 \u2022 (21.2, -12.5)",
+      "subtitle": "L1 • (21.2, -12.5)",
       "position": [
         21.18,
         1.6,
@@ -1207,13 +1277,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-72",
       "floorId": "L1",
       "name": "IGD UMUM",
-      "subtitle": "L1 \u2022 (17.2, -12.2)",
+      "subtitle": "L1 • (17.2, -12.2)",
       "position": [
         17.17,
         1.6,
@@ -1224,13 +1295,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-73",
       "floorId": "L1",
       "name": "MEDIK",
-      "subtitle": "L1 \u2022 (21.1, -11.8)",
+      "subtitle": "L1 • (21.1, -11.8)",
       "position": [
         21.15,
         1.6,
@@ -1241,13 +1313,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-74",
       "floorId": "L1",
       "name": "KORIDOR",
-      "subtitle": "L1 \u2022 (46.7, -10.6)",
+      "subtitle": "L1 • (46.7, -10.6)",
       "position": [
         46.74,
         1.6,
@@ -1258,13 +1331,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-75",
       "floorId": "L1",
       "name": "R. LINEN/ OBAT",
-      "subtitle": "L1 \u2022 (64.1, -10.1)",
+      "subtitle": "L1 • (64.1, -10.1)",
       "position": [
         64.11,
         1.6,
@@ -1275,13 +1349,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-76",
       "floorId": "L1",
       "name": "R. OPR",
-      "subtitle": "L1 \u2022 (46.8, -8.8)",
+      "subtitle": "L1 • (46.8, -8.8)",
       "position": [
         46.84,
         1.6,
@@ -1292,13 +1367,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-77",
       "floorId": "L1",
       "name": "R. LINEN/",
-      "subtitle": "L1 \u2022 (43.4, -8.8)",
+      "subtitle": "L1 • (43.4, -8.8)",
       "position": [
         43.4,
         1.6,
@@ -1309,13 +1385,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-78",
       "floorId": "L1",
       "name": "TOILET",
-      "subtitle": "L1 \u2022 (16.7, -8.6)",
+      "subtitle": "L1 • (16.7, -8.6)",
       "position": [
         16.73,
         1.6,
@@ -1326,13 +1403,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-79",
       "floorId": "L1",
       "name": "TOILET",
-      "subtitle": "L1 \u2022 (21.9, -8.6)",
+      "subtitle": "L1 • (21.9, -8.6)",
       "position": [
         21.85,
         1.6,
@@ -1343,13 +1421,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-80",
       "floorId": "L1",
       "name": "OBAT TOILET DIF & R.",
-      "subtitle": "L1 \u2022 (40.5, -8.5)",
+      "subtitle": "L1 • (40.5, -8.5)",
       "position": [
         40.52,
         1.6,
@@ -1360,13 +1439,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-81",
       "floorId": "L1",
       "name": "R. DEKONTAMINASI",
-      "subtitle": "L1 \u2022 (13.6, -8.1)",
+      "subtitle": "L1 • (13.6, -8.1)",
       "position": [
         13.58,
         1.6,
@@ -1377,13 +1457,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-82",
       "floorId": "L1",
       "name": "NS",
-      "subtitle": "L1 \u2022 (57.5, -7.9)",
+      "subtitle": "L1 • (57.5, -7.9)",
       "position": [
         57.48,
         1.6,
@@ -1394,13 +1475,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-83",
       "floorId": "L1",
       "name": "DIF",
-      "subtitle": "L1 \u2022 (16.7, -7.9)",
+      "subtitle": "L1 • (16.7, -7.9)",
       "position": [
         16.67,
         1.6,
@@ -1411,13 +1493,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-84",
       "floorId": "L1",
       "name": "DIF",
-      "subtitle": "L1 \u2022 (21.8, -7.9)",
+      "subtitle": "L1 • (21.8, -7.9)",
       "position": [
         21.8,
         1.6,
@@ -1428,13 +1511,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-85",
       "floorId": "L1",
       "name": "GANTI SPH",
-      "subtitle": "L1 \u2022 (48.4, -7.8)",
+      "subtitle": "L1 • (48.4, -7.8)",
       "position": [
         48.42,
         1.6,
@@ -1445,13 +1529,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-86",
       "floorId": "L1",
       "name": "R. PERAWAT",
-      "subtitle": "L1 \u2022 (55.2, -7.8)",
+      "subtitle": "L1 • (55.2, -7.8)",
       "position": [
         55.24,
         1.6,
@@ -1462,13 +1547,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-87",
       "floorId": "L1",
       "name": "NS",
-      "subtitle": "L1 \u2022 (63.9, -7.1)",
+      "subtitle": "L1 • (63.9, -7.1)",
       "position": [
         63.86,
         1.6,
@@ -1479,13 +1565,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-88",
       "floorId": "L1",
       "name": "R. GANTI",
-      "subtitle": "L1 \u2022 (56.1, -6.1)",
+      "subtitle": "L1 • (56.1, -6.1)",
       "position": [
         56.13,
         1.6,
@@ -1496,13 +1583,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-89",
       "floorId": "L1",
       "name": "OBSERVASI",
-      "subtitle": "L1 \u2022 (26.1, -6.1)",
+      "subtitle": "L1 • (26.1, -6.1)",
       "position": [
         26.08,
         1.6,
@@ -1513,13 +1601,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-90",
       "floorId": "L1",
       "name": "(Infant warmer)",
-      "subtitle": "L1 \u2022 (21.3, -6.1)",
+      "subtitle": "L1 • (21.3, -6.1)",
       "position": [
         21.29,
         1.6,
@@ -1530,13 +1619,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-91",
       "floorId": "L1",
       "name": "CATHLAB",
-      "subtitle": "L1 \u2022 (46.2, -5.4)",
+      "subtitle": "L1 • (46.2, -5.4)",
       "position": [
         46.23,
         1.6,
@@ -1547,13 +1637,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-92",
       "floorId": "L1",
       "name": "R. MESIN",
-      "subtitle": "L1 \u2022 (50.8, -5.3)",
+      "subtitle": "L1 • (50.8, -5.3)",
       "position": [
         50.81,
         1.6,
@@ -1564,13 +1655,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-93",
       "floorId": "L1",
       "name": "TINDAKAN",
-      "subtitle": "L1 \u2022 (32.3, -5.2)",
+      "subtitle": "L1 • (32.3, -5.2)",
       "position": [
         32.3,
         1.6,
@@ -1581,13 +1673,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-94",
       "floorId": "L1",
       "name": "R. STRETCHER",
-      "subtitle": "L1 \u2022 (12.1, -5.1)",
+      "subtitle": "L1 • (12.1, -5.1)",
       "position": [
         12.06,
         1.6,
@@ -1598,13 +1691,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-95",
       "floorId": "L1",
       "name": "R. GANTI",
-      "subtitle": "L1 \u2022 (56.1, -4.8)",
+      "subtitle": "L1 • (56.1, -4.8)",
       "position": [
         56.13,
         1.6,
@@ -1615,13 +1709,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-96",
       "floorId": "L1",
       "name": "TINDAKAN BEDAH",
-      "subtitle": "L1 \u2022 (34.5, -4.8)",
+      "subtitle": "L1 • (34.5, -4.8)",
       "position": [
         34.51,
         1.6,
@@ -1632,13 +1727,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-97",
       "floorId": "L1",
       "name": "TOILET",
-      "subtitle": "L1 \u2022 (14.7, -4.4)",
+      "subtitle": "L1 • (14.7, -4.4)",
       "position": [
         14.67,
         1.6,
@@ -1649,13 +1745,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-98",
       "floorId": "L1",
       "name": "NON BEDAH",
-      "subtitle": "L1 \u2022 (32.3, -4.2)",
+      "subtitle": "L1 • (32.3, -4.2)",
       "position": [
         32.26,
         1.6,
@@ -1666,13 +1763,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-99",
       "floorId": "L1",
       "name": "& KURSI",
-      "subtitle": "L1 \u2022 (12.0, -4.1)",
+      "subtitle": "L1 • (12.0, -4.1)",
       "position": [
         12.02,
         1.6,
@@ -1683,13 +1781,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-100",
       "floorId": "L1",
       "name": "R. PERSIAPAN & PEMULIHAN",
-      "subtitle": "L1 \u2022 (40.6, -3.8)",
+      "subtitle": "L1 • (40.6, -3.8)",
       "position": [
         40.63,
         1.6,
@@ -1700,13 +1799,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-101",
       "floorId": "L1",
       "name": "IGD PONEK",
-      "subtitle": "L1 \u2022 (19.1, -3.4)",
+      "subtitle": "L1 • (19.1, -3.4)",
       "position": [
         19.08,
         1.6,
@@ -1717,13 +1817,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-102",
       "floorId": "L1",
       "name": "R. DOKTER",
-      "subtitle": "L1 \u2022 (55.6, -3.2)",
+      "subtitle": "L1 • (55.6, -3.2)",
       "position": [
         55.59,
         1.6,
@@ -1734,13 +1835,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-103",
       "floorId": "L1",
       "name": "ICCVCU",
-      "subtitle": "L1 \u2022 (61.5, -3.2)",
+      "subtitle": "L1 • (61.5, -3.2)",
       "position": [
         61.46,
         1.6,
@@ -1751,13 +1853,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-104",
       "floorId": "L1",
       "name": "SU",
-      "subtitle": "L1 \u2022 (41.5, -2.3)",
+      "subtitle": "L1 • (41.5, -2.3)",
       "position": [
         41.51,
         1.6,
@@ -1768,13 +1871,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-105",
       "floorId": "L1",
       "name": "NS",
-      "subtitle": "L1 \u2022 (40.3, -0.9)",
+      "subtitle": "L1 • (40.3, -0.9)",
       "position": [
         40.33,
         1.6,
@@ -1785,13 +1889,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l1-106",
       "floorId": "L1",
       "name": "R. KA. INS",
-      "subtitle": "L1 \u2022 (54.5, -0.8)",
+      "subtitle": "L1 • (54.5, -0.8)",
       "position": [
         54.55,
         1.6,
@@ -1802,13 +1907,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-1",
       "floorId": "L2",
       "name": "+15 Pa AIRLOCK 2",
-      "subtitle": "L2 \u2022 (94.8, -53.8)",
+      "subtitle": "L2 • (94.8, -53.8)",
       "position": [
         94.77,
         5.8,
@@ -1819,13 +1925,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-2",
       "floorId": "L2",
       "name": "+5 Pa AIRLOCK 1",
-      "subtitle": "L2 \u2022 (87.5, -53.8)",
+      "subtitle": "L2 • (87.5, -53.8)",
       "position": [
         87.49,
         5.8,
@@ -1836,13 +1943,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-3",
       "floorId": "L2",
       "name": "T= 30CM TANGGUL +10 Pa GOWNING",
-      "subtitle": "L2 \u2022 (91.6, -53.7)",
+      "subtitle": "L2 • (91.6, -53.7)",
       "position": [
         91.58,
         5.8,
@@ -1853,15 +1961,16 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-4",
       "floorId": "L2",
       "name": "R. AHU",
-      "subtitle": "L2 \u2022 (84.0, -52.3)",
+      "subtitle": "L2 • (84.0, -52.3)",
       "position": [
-        84.0,
+        84,
         5.8,
         -52.34
       ],
@@ -1870,13 +1979,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-5",
       "floorId": "L2",
       "name": "PASS BOX",
-      "subtitle": "L2 \u2022 (92.9, -52.3)",
+      "subtitle": "L2 • (92.9, -52.3)",
       "position": [
         92.94,
         5.8,
@@ -1887,13 +1997,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-6",
       "floorId": "L2",
       "name": "PASS BOX",
-      "subtitle": "L2 \u2022 (88.5, -52.2)",
+      "subtitle": "L2 • (88.5, -52.2)",
       "position": [
         88.48,
         5.8,
@@ -1904,13 +2015,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-7",
       "floorId": "L2",
       "name": "PERSIAPAN +10 Pa",
-      "subtitle": "L2 \u2022 (91.1, -52.2)",
+      "subtitle": "L2 • (91.1, -52.2)",
       "position": [
         91.08,
         5.8,
@@ -1921,13 +2033,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-8",
       "floorId": "L2",
       "name": "-5 Pa",
-      "subtitle": "L2 \u2022 (94.8, -51.9)",
+      "subtitle": "L2 • (94.8, -51.9)",
       "position": [
         94.75,
         5.8,
@@ -1938,13 +2051,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-9",
       "floorId": "L2",
       "name": "LAB CYTOTOXIC",
-      "subtitle": "L2 \u2022 (84.0, -51.4)",
+      "subtitle": "L2 • (84.0, -51.4)",
       "position": [
         84.05,
         5.8,
@@ -1955,13 +2069,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-10",
       "floorId": "L2",
       "name": "R. PERBEKALAN",
-      "subtitle": "L2 \u2022 (87.3, -51.0)",
+      "subtitle": "L2 • (87.3, -51.0)",
       "position": [
         87.35,
         5.8,
@@ -1972,13 +2087,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-11",
       "floorId": "L2",
       "name": "PASS BOX",
-      "subtitle": "L2 \u2022 (90.6, -50.7)",
+      "subtitle": "L2 • (90.6, -50.7)",
       "position": [
         90.6,
         5.8,
@@ -1989,13 +2105,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-12",
       "floorId": "L2",
       "name": "HC LAB CYTOTOXIC",
-      "subtitle": "L2 \u2022 (94.8, -50.6)",
+      "subtitle": "L2 • (94.8, -50.6)",
       "position": [
         94.84,
         5.8,
@@ -2006,13 +2123,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-13",
       "floorId": "L2",
       "name": "R. LAKTASI",
-      "subtitle": "L2 \u2022 (79.9, -50.2)",
+      "subtitle": "L2 • (79.9, -50.2)",
       "position": [
         79.94,
         5.8,
@@ -2023,13 +2141,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-14",
       "floorId": "L2",
       "name": "PENGAMBILAN",
-      "subtitle": "L2 \u2022 (91.2, -50.0)",
+      "subtitle": "L2 • (91.2, -50.0)",
       "position": [
         91.19,
         5.8,
@@ -2040,13 +2159,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-15",
       "floorId": "L2",
       "name": "OBAT",
-      "subtitle": "L2 \u2022 (91.1, -49.4)",
+      "subtitle": "L2 • (91.1, -49.4)",
       "position": [
         91.07,
         5.8,
@@ -2057,13 +2177,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-16",
       "floorId": "L2",
       "name": "PASS THROUGH",
-      "subtitle": "L2 \u2022 (92.7, -49.4)",
+      "subtitle": "L2 • (92.7, -49.4)",
       "position": [
         92.73,
         5.8,
@@ -2074,13 +2195,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-17",
       "floorId": "L2",
       "name": "SPOEL HOEK",
-      "subtitle": "L2 \u2022 (81.9, -45.9)",
+      "subtitle": "L2 • (81.9, -45.9)",
       "position": [
         81.94,
         5.8,
@@ -2091,13 +2213,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-18",
       "floorId": "L2",
       "name": "TOILET DIF",
-      "subtitle": "L2 \u2022 (79.3, -45.8)",
+      "subtitle": "L2 • (79.3, -45.8)",
       "position": [
         79.3,
         5.8,
@@ -2108,13 +2231,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-19",
       "floorId": "L2",
       "name": "R. KEMOTERAPI",
-      "subtitle": "L2 \u2022 (89.0, -42.8)",
+      "subtitle": "L2 • (89.0, -42.8)",
       "position": [
         89.01,
         5.8,
@@ -2125,13 +2249,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-20",
       "floorId": "L2",
       "name": "NS",
-      "subtitle": "L2 \u2022 (88.6, -40.4)",
+      "subtitle": "L2 • (88.6, -40.4)",
       "position": [
         88.6,
         5.8,
@@ -2142,13 +2267,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-21",
       "floorId": "L2",
       "name": "R. LINEN DAN ALAT",
-      "subtitle": "L2 \u2022 (83.8, -38.8)",
+      "subtitle": "L2 • (83.8, -38.8)",
       "position": [
         83.78,
         5.8,
@@ -2159,13 +2285,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-22",
       "floorId": "L2",
       "name": "RUANG TUNGGU",
-      "subtitle": "L2 \u2022 (76.7, -38.6)",
+      "subtitle": "L2 • (76.7, -38.6)",
       "position": [
         76.7,
         5.8,
@@ -2176,13 +2303,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-23",
       "floorId": "L2",
       "name": "R. OBAT",
-      "subtitle": "L2 \u2022 (87.2, -38.4)",
+      "subtitle": "L2 • (87.2, -38.4)",
       "position": [
         87.21,
         5.8,
@@ -2193,13 +2321,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-24",
       "floorId": "L2",
       "name": "OPEN PLAN LABORATORIUM",
-      "subtitle": "L2 \u2022 (93.1, -37.1)",
+      "subtitle": "L2 • (93.1, -37.1)",
       "position": [
         93.06,
         5.8,
@@ -2210,13 +2339,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-25",
       "floorId": "L2",
       "name": "RUANG ALAT",
-      "subtitle": "L2 \u2022 (83.8, -35.9)",
+      "subtitle": "L2 • (83.8, -35.9)",
       "position": [
         83.84,
         5.8,
@@ -2227,13 +2357,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-26",
       "floorId": "L2",
       "name": "R. REAGEN",
-      "subtitle": "L2 \u2022 (87.2, -35.6)",
+      "subtitle": "L2 • (87.2, -35.6)",
       "position": [
         87.22,
         5.8,
@@ -2244,13 +2375,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-27",
       "floorId": "L2",
       "name": "TOILET",
-      "subtitle": "L2 \u2022 (83.1, -31.1)",
+      "subtitle": "L2 • (83.1, -31.1)",
       "position": [
         83.11,
         5.8,
@@ -2261,13 +2393,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-28",
       "floorId": "L2",
       "name": "R. GROSSING",
-      "subtitle": "L2 \u2022 (90.7, -31.0)",
+      "subtitle": "L2 • (90.7, -31.0)",
       "position": [
         90.73,
         5.8,
@@ -2278,13 +2411,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-29",
       "floorId": "L2",
       "name": "R. PETUGAS",
-      "subtitle": "L2 \u2022 (86.5, -31.0)",
+      "subtitle": "L2 • (86.5, -31.0)",
       "position": [
         86.47,
         5.8,
@@ -2295,13 +2429,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-30",
       "floorId": "L2",
       "name": "R. POTONG BEKU",
-      "subtitle": "L2 \u2022 (94.6, -31.0)",
+      "subtitle": "L2 • (94.6, -31.0)",
       "position": [
         94.61,
         5.8,
@@ -2312,13 +2447,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-31",
       "floorId": "L2",
       "name": "R. AMBIL SAMPLE",
-      "subtitle": "L2 \u2022 (80.2, -30.9)",
+      "subtitle": "L2 • (80.2, -30.9)",
       "position": [
         80.18,
         5.8,
@@ -2329,13 +2465,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-32",
       "floorId": "L2",
       "name": "TOILET WANITA",
-      "subtitle": "L2 \u2022 (69.3, -30.5)",
+      "subtitle": "L2 • (69.3, -30.5)",
       "position": [
         69.35,
         5.8,
@@ -2346,13 +2483,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-33",
       "floorId": "L2",
       "name": "BORDES",
-      "subtitle": "L2 \u2022 (43.9, -30.1)",
+      "subtitle": "L2 • (43.9, -30.1)",
       "position": [
         43.85,
         5.8,
@@ -2363,13 +2501,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-34",
       "floorId": "L2",
       "name": "BORDES",
-      "subtitle": "L2 \u2022 (54.6, -30.1)",
+      "subtitle": "L2 • (54.6, -30.1)",
       "position": [
         54.65,
         5.8,
@@ -2380,13 +2519,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-35",
       "floorId": "L2",
       "name": "DBD",
-      "subtitle": "L2 \u2022 (14.2, -29.1)",
+      "subtitle": "L2 • (14.2, -29.1)",
       "position": [
         14.22,
         5.8,
@@ -2397,13 +2537,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-36",
       "floorId": "L2",
       "name": "TOILET DIFABLE",
-      "subtitle": "L2 \u2022 (68.3, -28.7)",
+      "subtitle": "L2 • (68.3, -28.7)",
       "position": [
         68.26,
         5.8,
@@ -2414,13 +2555,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-37",
       "floorId": "L2",
       "name": "BORDES",
-      "subtitle": "L2 \u2022 (32.5, -28.6)",
+      "subtitle": "L2 • (32.5, -28.6)",
       "position": [
         32.55,
         5.8,
@@ -2431,13 +2573,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-38",
       "floorId": "L2",
       "name": "SPOEL HOEK",
-      "subtitle": "L2 \u2022 (16.1, -27.5)",
+      "subtitle": "L2 • (16.1, -27.5)",
       "position": [
         16.14,
         5.8,
@@ -2448,13 +2591,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-39",
       "floorId": "L2",
       "name": "BORDES",
-      "subtitle": "L2 \u2022 (54.6, -27.2)",
+      "subtitle": "L2 • (54.6, -27.2)",
       "position": [
         54.65,
         5.8,
@@ -2465,13 +2609,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-40",
       "floorId": "L2",
       "name": "KLINIK 1 KLINIK 2 KLINIK 3 KLINIK 4 KLINIK 5",
-      "subtitle": "L2 \u2022 (87.3, -27.2)",
+      "subtitle": "L2 • (87.3, -27.2)",
       "position": [
         87.32,
         5.8,
@@ -2482,13 +2627,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-41",
       "floorId": "L2",
       "name": "BORDES",
-      "subtitle": "L2 \u2022 (43.9, -27.2)",
+      "subtitle": "L2 • (43.9, -27.2)",
       "position": [
         43.85,
         5.8,
@@ -2499,13 +2645,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-42",
       "floorId": "L2",
       "name": "VOID",
-      "subtitle": "L2 \u2022 (61.8, -27.0)",
+      "subtitle": "L2 • (61.8, -27.0)",
       "position": [
         61.77,
         5.8,
@@ -2516,13 +2663,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-43",
       "floorId": "L2",
       "name": "TOILET",
-      "subtitle": "L2 \u2022 (69.3, -26.8)",
+      "subtitle": "L2 • (69.3, -26.8)",
       "position": [
         69.33,
         5.8,
@@ -2533,13 +2681,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-44",
       "floorId": "L2",
       "name": "PRIA",
-      "subtitle": "L2 \u2022 (69.3, -26.1)",
+      "subtitle": "L2 • (69.3, -26.1)",
       "position": [
         69.28,
         5.8,
@@ -2550,13 +2699,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-45",
       "floorId": "L2",
       "name": "JAN",
-      "subtitle": "L2 \u2022 (73.2, -25.9)",
+      "subtitle": "L2 • (73.2, -25.9)",
       "position": [
         73.24,
         5.8,
@@ -2567,13 +2717,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-46",
       "floorId": "L2",
       "name": "LINEN KOTOR",
-      "subtitle": "L2 \u2022 (16.1, -25.4)",
+      "subtitle": "L2 • (16.1, -25.4)",
       "position": [
         16.1,
         5.8,
@@ -2584,13 +2735,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-47",
       "floorId": "L2",
       "name": "RUANG TUNGGU KLINIK",
-      "subtitle": "L2 \u2022 (90.2, -24.3)",
+      "subtitle": "L2 • (90.2, -24.3)",
       "position": [
         90.23,
         5.8,
@@ -2601,13 +2753,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-48",
       "floorId": "L2",
       "name": "KORIDOR",
-      "subtitle": "L2 \u2022 (69.7, -24.2)",
+      "subtitle": "L2 • (69.7, -24.2)",
       "position": [
         69.74,
         5.8,
@@ -2618,13 +2771,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-49",
       "floorId": "L2",
       "name": "TANGGA DARURAT",
-      "subtitle": "L2 \u2022 (11.6, -23.9)",
+      "subtitle": "L2 • (11.6, -23.9)",
       "position": [
         11.55,
         5.8,
@@ -2635,13 +2789,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-50",
       "floorId": "L2",
       "name": "VOID",
-      "subtitle": "L2 \u2022 (38.5, -23.9)",
+      "subtitle": "L2 • (38.5, -23.9)",
       "position": [
         38.45,
         5.8,
@@ -2652,13 +2807,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-51",
       "floorId": "L2",
       "name": "JAN",
-      "subtitle": "L2 \u2022 (16.1, -23.8)",
+      "subtitle": "L2 • (16.1, -23.8)",
       "position": [
         16.06,
         5.8,
@@ -2669,13 +2825,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-52",
       "floorId": "L2",
       "name": "TOILET",
-      "subtitle": "L2 \u2022 (16.1, -21.6)",
+      "subtitle": "L2 • (16.1, -21.6)",
       "position": [
         16.12,
         5.8,
@@ -2686,13 +2843,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-53",
       "floorId": "L2",
       "name": "TOILET",
-      "subtitle": "L2 \u2022 (57.8, -21.5)",
+      "subtitle": "L2 • (57.8, -21.5)",
       "position": [
         57.83,
         5.8,
@@ -2703,13 +2861,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-54",
       "floorId": "L2",
       "name": "R.PERAWAT",
-      "subtitle": "L2 \u2022 (50.4, -21.2)",
+      "subtitle": "L2 • (50.4, -21.2)",
       "position": [
         50.44,
         5.8,
@@ -2720,13 +2879,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-55",
       "floorId": "L2",
       "name": "NS",
-      "subtitle": "L2 \u2022 (79.8, -21.1)",
+      "subtitle": "L2 • (79.8, -21.1)",
       "position": [
         79.8,
         5.8,
@@ -2737,13 +2897,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-56",
       "floorId": "L2",
       "name": "R. PANEL",
-      "subtitle": "L2 \u2022 (69.3, -20.6)",
+      "subtitle": "L2 • (69.3, -20.6)",
       "position": [
         69.28,
         5.8,
@@ -2754,13 +2915,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-57",
       "floorId": "L2",
       "name": "PANTRY",
-      "subtitle": "L2 \u2022 (58.0, -19.4)",
+      "subtitle": "L2 • (58.0, -19.4)",
       "position": [
         57.96,
         5.8,
@@ -2771,13 +2933,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-58",
       "floorId": "L2",
       "name": "R. PERAWAT",
-      "subtitle": "L2 \u2022 (14.9, -19.4)",
+      "subtitle": "L2 • (14.9, -19.4)",
       "position": [
         14.91,
         5.8,
@@ -2788,13 +2951,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-59",
       "floorId": "L2",
       "name": "R. PETUGAS",
-      "subtitle": "L2 \u2022 (80.1, -19.4)",
+      "subtitle": "L2 • (80.1, -19.4)",
       "position": [
         80.08,
         5.8,
@@ -2805,13 +2969,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-60",
       "floorId": "L2",
       "name": "RANAP KRIS",
-      "subtitle": "L2 \u2022 (20.6, -19.0)",
+      "subtitle": "L2 • (20.6, -19.0)",
       "position": [
         20.57,
         5.8,
@@ -2822,13 +2987,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-61",
       "floorId": "L2",
       "name": "RANAP KRIS",
-      "subtitle": "L2 \u2022 (27.8, -19.0)",
+      "subtitle": "L2 • (27.8, -19.0)",
       "position": [
         27.8,
         5.8,
@@ -2839,13 +3005,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-62",
       "floorId": "L2",
       "name": "RANAP KRIS",
-      "subtitle": "L2 \u2022 (35.0, -19.0)",
+      "subtitle": "L2 • (35.0, -19.0)",
       "position": [
         35.03,
         5.8,
@@ -2856,13 +3023,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-63",
       "floorId": "L2",
       "name": "RANAP KRIS",
-      "subtitle": "L2 \u2022 (42.2, -19.0)",
+      "subtitle": "L2 • (42.2, -19.0)",
       "position": [
         42.21,
         5.8,
@@ -2873,13 +3041,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-64",
       "floorId": "L2",
       "name": "RANAP VIP",
-      "subtitle": "L2 \u2022 (3.6, -18.8)",
+      "subtitle": "L2 • (3.6, -18.8)",
       "position": [
         3.65,
         5.8,
@@ -2890,13 +3059,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-65",
       "floorId": "L2",
       "name": "RANAP VIP",
-      "subtitle": "L2 \u2022 (7.1, -18.8)",
+      "subtitle": "L2 • (7.1, -18.8)",
       "position": [
         7.08,
         5.8,
@@ -2907,13 +3077,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-66",
       "floorId": "L2",
       "name": "R. KONSULTASI",
-      "subtitle": "L2 \u2022 (83.4, -17.5)",
+      "subtitle": "L2 • (83.4, -17.5)",
       "position": [
         83.4,
         5.8,
@@ -2924,13 +3095,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-67",
       "floorId": "L2",
       "name": "KA INSTALASI",
-      "subtitle": "L2 \u2022 (51.3, -17.2)",
+      "subtitle": "L2 • (51.3, -17.2)",
       "position": [
         51.3,
         5.8,
@@ -2941,13 +3113,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-68",
       "floorId": "L2",
       "name": "R.OBAT &LINEN",
-      "subtitle": "L2 \u2022 (57.3, -16.9)",
+      "subtitle": "L2 • (57.3, -16.9)",
       "position": [
         57.33,
         5.8,
@@ -2958,13 +3131,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-69",
       "floorId": "L2",
       "name": "R. DOKTER C.U",
-      "subtitle": "L2 \u2022 (14.6, -16.8)",
+      "subtitle": "L2 • (14.6, -16.8)",
       "position": [
         14.56,
         5.8,
@@ -2975,13 +3149,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-70",
       "floorId": "L2",
       "name": "R. TINDAKAN",
-      "subtitle": "L2 \u2022 (47.5, -16.4)",
+      "subtitle": "L2 • (47.5, -16.4)",
       "position": [
         47.5,
         5.8,
@@ -2992,13 +3167,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-71",
       "floorId": "L2",
       "name": "R. DOKTER",
-      "subtitle": "L2 \u2022 (51.1, -15.0)",
+      "subtitle": "L2 • (51.1, -15.0)",
       "position": [
         51.11,
         5.8,
@@ -3009,13 +3185,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-72",
       "floorId": "L2",
       "name": "R.TUNGGU KELUARGA",
-      "subtitle": "L2 \u2022 (66.8, -14.7)",
+      "subtitle": "L2 • (66.8, -14.7)",
       "position": [
         66.83,
         5.8,
@@ -3026,13 +3203,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-73",
       "floorId": "L2",
       "name": "VOID",
-      "subtitle": "L2 \u2022 (76.2, -14.4)",
+      "subtitle": "L2 • (76.2, -14.4)",
       "position": [
         76.21,
         5.8,
@@ -3043,13 +3221,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-74",
       "floorId": "L2",
       "name": "NS",
-      "subtitle": "L2 \u2022 (54.4, -14.4)",
+      "subtitle": "L2 • (54.4, -14.4)",
       "position": [
         54.39,
         5.8,
@@ -3060,13 +3239,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-75",
       "floorId": "L2",
       "name": "NS",
-      "subtitle": "L2 \u2022 (14.4, -14.2)",
+      "subtitle": "L2 • (14.4, -14.2)",
       "position": [
         14.43,
         5.8,
@@ -3077,13 +3257,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-76",
       "floorId": "L2",
       "name": "& KONSULTASI",
-      "subtitle": "L2 \u2022 (51.1, -14.1)",
+      "subtitle": "L2 • (51.1, -14.1)",
       "position": [
         51.15,
         5.8,
@@ -3094,13 +3275,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-77",
       "floorId": "L2",
       "name": "REHAB MEDIK",
-      "subtitle": "L2 \u2022 (85.2, -13.6)",
+      "subtitle": "L2 • (85.2, -13.6)",
       "position": [
         85.23,
         5.8,
@@ -3111,13 +3293,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-78",
       "floorId": "L2",
       "name": "DBC",
-      "subtitle": "L2 \u2022 (59.0, -13.3)",
+      "subtitle": "L2 • (59.0, -13.3)",
       "position": [
         58.96,
         5.8,
@@ -3128,13 +3311,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-79",
       "floorId": "L2",
       "name": "HALL LIFT",
-      "subtitle": "L2 \u2022 (63.7, -11.7)",
+      "subtitle": "L2 • (63.7, -11.7)",
       "position": [
         63.71,
         5.8,
@@ -3145,13 +3329,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-80",
       "floorId": "L2",
       "name": "KORIDOR KORIDOR KORIDOR",
-      "subtitle": "L2 \u2022 (34.3, -11.4)",
+      "subtitle": "L2 • (34.3, -11.4)",
       "position": [
         34.31,
         5.8,
@@ -3162,13 +3347,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-81",
       "floorId": "L2",
       "name": "AIRLOCK",
-      "subtitle": "L2 \u2022 (55.5, -8.3)",
+      "subtitle": "L2 • (55.5, -8.3)",
       "position": [
         55.48,
         5.8,
@@ -3179,13 +3365,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-82",
       "floorId": "L2",
       "name": "MUSHALLA WANITA",
-      "subtitle": "L2 \u2022 (60.7, -5.7)",
+      "subtitle": "L2 • (60.7, -5.7)",
       "position": [
         60.74,
         5.8,
@@ -3196,13 +3383,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-83",
       "floorId": "L2",
       "name": "KANOPI",
-      "subtitle": "L2 \u2022 (81.1, -4.9)",
+      "subtitle": "L2 • (81.1, -4.9)",
       "position": [
         81.11,
         5.8,
@@ -3213,13 +3401,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-84",
       "floorId": "L2",
       "name": "KANOPI",
-      "subtitle": "L2 \u2022 (75.6, -4.9)",
+      "subtitle": "L2 • (75.6, -4.9)",
       "position": [
         75.6,
         5.8,
@@ -3230,13 +3419,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-85",
       "floorId": "L2",
       "name": "RANAP VVIP",
-      "subtitle": "L2 \u2022 (4.5, -4.9)",
+      "subtitle": "L2 • (4.5, -4.9)",
       "position": [
         4.46,
         5.8,
@@ -3247,13 +3437,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-86",
       "floorId": "L2",
       "name": "RANAP",
-      "subtitle": "L2 \u2022 (49.3, -4.4)",
+      "subtitle": "L2 • (49.3, -4.4)",
       "position": [
         49.34,
         5.8,
@@ -3264,13 +3455,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-87",
       "floorId": "L2",
       "name": "R. ISOLASI",
-      "subtitle": "L2 \u2022 (55.4, -4.3)",
+      "subtitle": "L2 • (55.4, -4.3)",
       "position": [
         55.39,
         5.8,
@@ -3281,13 +3473,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-88",
       "floorId": "L2",
       "name": "RANAP",
-      "subtitle": "L2 \u2022 (13.4, -3.7)",
+      "subtitle": "L2 • (13.4, -3.7)",
       "position": [
         13.37,
         5.8,
@@ -3298,13 +3491,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-89",
       "floorId": "L2",
       "name": "RANAP",
-      "subtitle": "L2 \u2022 (20.6, -3.7)",
+      "subtitle": "L2 • (20.6, -3.7)",
       "position": [
         20.57,
         5.8,
@@ -3315,13 +3509,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-90",
       "floorId": "L2",
       "name": "RANAP",
-      "subtitle": "L2 \u2022 (27.8, -3.7)",
+      "subtitle": "L2 • (27.8, -3.7)",
       "position": [
         27.8,
         5.8,
@@ -3332,13 +3527,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-91",
       "floorId": "L2",
       "name": "RANAP",
-      "subtitle": "L2 \u2022 (35.0, -3.7)",
+      "subtitle": "L2 • (35.0, -3.7)",
       "position": [
         35.03,
         5.8,
@@ -3349,13 +3545,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-92",
       "floorId": "L2",
       "name": "RANAP",
-      "subtitle": "L2 \u2022 (42.2, -3.7)",
+      "subtitle": "L2 • (42.2, -3.7)",
       "position": [
         42.21,
         5.8,
@@ -3366,13 +3563,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-93",
       "floorId": "L2",
       "name": "KRIS (STROKE)",
-      "subtitle": "L2 \u2022 (49.4, -3.4)",
+      "subtitle": "L2 • (49.4, -3.4)",
       "position": [
         49.38,
         5.8,
@@ -3383,13 +3581,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-94",
       "floorId": "L2",
       "name": "KRIS",
-      "subtitle": "L2 \u2022 (13.3, -3.0)",
+      "subtitle": "L2 • (13.3, -3.0)",
       "position": [
         13.35,
         5.8,
@@ -3400,13 +3599,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-95",
       "floorId": "L2",
       "name": "KRIS",
-      "subtitle": "L2 \u2022 (20.6, -3.0)",
+      "subtitle": "L2 • (20.6, -3.0)",
       "position": [
         20.55,
         5.8,
@@ -3417,13 +3617,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-96",
       "floorId": "L2",
       "name": "KRIS",
-      "subtitle": "L2 \u2022 (27.8, -3.0)",
+      "subtitle": "L2 • (27.8, -3.0)",
       "position": [
         27.77,
         5.8,
@@ -3434,13 +3635,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-97",
       "floorId": "L2",
       "name": "KRIS",
-      "subtitle": "L2 \u2022 (35.0, -3.0)",
+      "subtitle": "L2 • (35.0, -3.0)",
       "position": [
         35.01,
         5.8,
@@ -3451,13 +3653,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-98",
       "floorId": "L2",
       "name": "KRIS",
-      "subtitle": "L2 \u2022 (42.2, -3.0)",
+      "subtitle": "L2 • (42.2, -3.0)",
       "position": [
         42.2,
         5.8,
@@ -3468,13 +3671,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-99",
       "floorId": "L2",
       "name": "MUSHALLA",
-      "subtitle": "L2 \u2022 (60.7, -2.2)",
+      "subtitle": "L2 • (60.7, -2.2)",
       "position": [
         60.74,
         5.8,
@@ -3485,13 +3689,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l2-100",
       "floorId": "L2",
       "name": "PRIA",
-      "subtitle": "L2 \u2022 (60.7, -1.5)",
+      "subtitle": "L2 • (60.7, -1.5)",
       "position": [
         60.66,
         5.8,
@@ -3502,16 +3707,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-1",
       "floorId": "L3",
       "name": "DAPUR",
-      "subtitle": "L3 \u2022 (87.7, -53.5)",
+      "subtitle": "L3 • (87.7, -53.5)",
       "position": [
         87.74,
-        10.0,
+        10,
         -53.52
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3519,16 +3725,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-2",
       "floorId": "L3",
       "name": "TRAFO /MEP SPH",
-      "subtitle": "L3 \u2022 (83.3, -53.1)",
+      "subtitle": "L3 • (83.3, -53.1)",
       "position": [
         83.32,
-        10.0,
+        10,
         -53.09
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3536,16 +3743,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-3",
       "floorId": "L3",
       "name": "TANGGA DARURAT",
-      "subtitle": "L3 \u2022 (77.0, -52.9)",
+      "subtitle": "L3 • (77.0, -52.9)",
       "position": [
         76.98,
-        10.0,
+        10,
         -52.91
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3553,16 +3761,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-4",
       "floorId": "L3",
       "name": "SUSU CU",
-      "subtitle": "L3 \u2022 (91.8, -52.9)",
+      "subtitle": "L3 • (91.8, -52.9)",
       "position": [
         91.75,
-        10.0,
+        10,
         -52.85
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3570,16 +3779,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-5",
       "floorId": "L3",
       "name": "NS NICU",
-      "subtitle": "L3 \u2022 (93.4, -49.5)",
+      "subtitle": "L3 • (93.4, -49.5)",
       "position": [
         93.38,
-        10.0,
+        10,
         -49.49
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3587,16 +3797,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-6",
       "floorId": "L3",
       "name": "ISOLASI HCU",
-      "subtitle": "L3 \u2022 (95.4, -46.4)",
+      "subtitle": "L3 • (95.4, -46.4)",
       "position": [
         95.36,
-        10.0,
+        10,
         -46.36
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3604,16 +3815,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-7",
       "floorId": "L3",
       "name": "HCU AIR LOCK",
-      "subtitle": "L3 \u2022 (90.6, -42.3)",
+      "subtitle": "L3 • (90.6, -42.3)",
       "position": [
         90.59,
-        10.0,
+        10,
         -42.29
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3621,16 +3833,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-8",
       "floorId": "L3",
       "name": "NS",
-      "subtitle": "L3 \u2022 (85.6, -40.8)",
+      "subtitle": "L3 • (85.6, -40.8)",
       "position": [
         85.62,
-        10.0,
+        10,
         -40.78
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3638,16 +3851,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-9",
       "floorId": "L3",
       "name": "RUANG TUNGGU",
-      "subtitle": "L3 \u2022 (76.2, -40.2)",
+      "subtitle": "L3 • (76.2, -40.2)",
       "position": [
         76.22,
-        10.0,
+        10,
         -40.24
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3655,16 +3869,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-10",
       "floorId": "L3",
       "name": "LOKER PRIA",
-      "subtitle": "L3 \u2022 (79.9, -40.2)",
+      "subtitle": "L3 • (79.9, -40.2)",
       "position": [
         79.94,
-        10.0,
+        10,
         -40.16
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3672,16 +3887,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-11",
       "floorId": "L3",
       "name": "R. PETUGAS",
-      "subtitle": "L3 \u2022 (95.6, -39.6)",
+      "subtitle": "L3 • (95.6, -39.6)",
       "position": [
         95.6,
-        10.0,
+        10,
         -39.56
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3689,16 +3905,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-12",
       "floorId": "L3",
       "name": "LOUNGE TENAGA",
-      "subtitle": "L3 \u2022 (82.8, -39.1)",
+      "subtitle": "L3 • (82.8, -39.1)",
       "position": [
         82.85,
-        10.0,
+        10,
         -39.14
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3706,16 +3923,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-13",
       "floorId": "L3",
       "name": "KM KM",
-      "subtitle": "L3 \u2022 (79.8, -38.8)",
+      "subtitle": "L3 • (79.8, -38.8)",
       "position": [
         79.85,
-        10.0,
+        10,
         -38.76
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3723,16 +3941,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-14",
       "floorId": "L3",
       "name": "KA. INS",
-      "subtitle": "L3 \u2022 (93.6, -38.5)",
+      "subtitle": "L3 • (93.6, -38.5)",
       "position": [
         93.61,
-        10.0,
+        10,
         -38.54
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3740,16 +3959,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-15",
       "floorId": "L3",
       "name": "MEDIS",
-      "subtitle": "L3 \u2022 (82.8, -38.2)",
+      "subtitle": "L3 • (82.8, -38.2)",
       "position": [
         82.82,
-        10.0,
+        10,
         -38.17
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3757,16 +3977,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-16",
       "floorId": "L3",
       "name": "LINEN/ R. ALAT",
-      "subtitle": "L3 \u2022 (90.5, -37.9)",
+      "subtitle": "L3 • (90.5, -37.9)",
       "position": [
         90.55,
-        10.0,
+        10,
         -37.87
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3774,16 +3995,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-17",
       "floorId": "L3",
       "name": "LOKER WANITA R. OBAT",
-      "subtitle": "L3 \u2022 (83.7, -37.5)",
+      "subtitle": "L3 • (83.7, -37.5)",
       "position": [
         83.71,
-        10.0,
+        10,
         -37.49
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3791,16 +4013,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-18",
       "floorId": "L3",
       "name": "NS",
-      "subtitle": "L3 \u2022 (85.5, -36.7)",
+      "subtitle": "L3 • (85.5, -36.7)",
       "position": [
         85.49,
-        10.0,
+        10,
         -36.69
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3808,16 +4031,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-19",
       "floorId": "L3",
       "name": "AIR LOCK",
-      "subtitle": "L3 \u2022 (95.3, -35.1)",
+      "subtitle": "L3 • (95.3, -35.1)",
       "position": [
         95.34,
-        10.0,
+        10,
         -35.07
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3825,16 +4049,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-20",
       "floorId": "L3",
       "name": "ICU",
-      "subtitle": "L3 \u2022 (85.7, -34.7)",
+      "subtitle": "L3 • (85.7, -34.7)",
       "position": [
         85.73,
-        10.0,
+        10,
         -34.73
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3842,16 +4067,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-21",
       "floorId": "L3",
       "name": "ISOLASI ICU",
-      "subtitle": "L3 \u2022 (95.5, -32.6)",
+      "subtitle": "L3 • (95.5, -32.6)",
       "position": [
         95.5,
-        10.0,
+        10,
         -32.63
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3859,16 +4085,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-22",
       "floorId": "L3",
       "name": "TOILET WANITA",
-      "subtitle": "L3 \u2022 (69.1, -30.4)",
+      "subtitle": "L3 • (69.1, -30.4)",
       "position": [
         69.14,
-        10.0,
+        10,
         -30.35
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3876,16 +4103,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-23",
       "floorId": "L3",
       "name": "BORDES",
-      "subtitle": "L3 \u2022 (43.9, -30.0)",
+      "subtitle": "L3 • (43.9, -30.0)",
       "position": [
         43.9,
-        10.0,
+        10,
         -30.04
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3893,16 +4121,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-24",
       "floorId": "L3",
       "name": "BORDES",
-      "subtitle": "L3 \u2022 (54.7, -30.0)",
+      "subtitle": "L3 • (54.7, -30.0)",
       "position": [
         54.7,
-        10.0,
+        10,
         -30.04
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3910,16 +4139,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-25",
       "floorId": "L3",
       "name": "DBD",
-      "subtitle": "L3 \u2022 (14.0, -28.9)",
+      "subtitle": "L3 • (14.0, -28.9)",
       "position": [
         14.04,
-        10.0,
+        10,
         -28.85
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3927,16 +4157,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-26",
       "floorId": "L3",
       "name": "TOILET DIF",
-      "subtitle": "L3 \u2022 (82.7, -28.8)",
+      "subtitle": "L3 • (82.7, -28.8)",
       "position": [
         82.71,
-        10.0,
+        10,
         -28.84
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3944,16 +4175,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-27",
       "floorId": "L3",
       "name": "TOILET DIFABLE",
-      "subtitle": "L3 \u2022 (68.3, -28.3)",
+      "subtitle": "L3 • (68.3, -28.3)",
       "position": [
         68.33,
-        10.0,
+        10,
         -28.33
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3961,16 +4193,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-28",
       "floorId": "L3",
       "name": "GUDANG",
-      "subtitle": "L3 \u2022 (79.8, -27.9)",
+      "subtitle": "L3 • (79.8, -27.9)",
       "position": [
         79.84,
-        10.0,
+        10,
         -27.92
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3978,16 +4211,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-29",
       "floorId": "L3",
       "name": "SPOEL HOEK",
-      "subtitle": "L3 \u2022 (16.2, -27.5)",
+      "subtitle": "L3 • (16.2, -27.5)",
       "position": [
         16.17,
-        10.0,
+        10,
         -27.5
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -3995,16 +4229,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-30",
       "floorId": "L3",
       "name": "BORDES",
-      "subtitle": "L3 \u2022 (54.7, -27.2)",
+      "subtitle": "L3 • (54.7, -27.2)",
       "position": [
         54.7,
-        10.0,
+        10,
         -27.24
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4012,16 +4247,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-31",
       "floorId": "L3",
       "name": "HD ISOLASI",
-      "subtitle": "L3 \u2022 (87.8, -27.2)",
+      "subtitle": "L3 • (87.8, -27.2)",
       "position": [
         87.82,
-        10.0,
+        10,
         -27.18
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4029,16 +4265,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-32",
       "floorId": "L3",
       "name": "HD ISOLASI",
-      "subtitle": "L3 \u2022 (83.3, -27.0)",
+      "subtitle": "L3 • (83.3, -27.0)",
       "position": [
         83.32,
-        10.0,
+        10,
         -27.01
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4046,16 +4283,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-33",
       "floorId": "L3",
       "name": "TOILET PRIA",
-      "subtitle": "L3 \u2022 (69.1, -26.6)",
+      "subtitle": "L3 • (69.1, -26.6)",
       "position": [
         69.13,
-        10.0,
+        10,
         -26.61
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4063,16 +4301,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-34",
       "floorId": "L3",
       "name": "JAN",
-      "subtitle": "L3 \u2022 (73.3, -26.1)",
+      "subtitle": "L3 • (73.3, -26.1)",
       "position": [
         73.28,
-        10.0,
+        10,
         -26.09
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4080,16 +4319,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-35",
       "floorId": "L3",
       "name": "LINEN KOTOR",
-      "subtitle": "L3 \u2022 (16.1, -25.2)",
+      "subtitle": "L3 • (16.1, -25.2)",
       "position": [
         16.1,
-        10.0,
+        10,
         -25.21
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4097,16 +4337,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-36",
       "floorId": "L3",
       "name": "AIR LOCK",
-      "subtitle": "L3 \u2022 (84.0, -24.5)",
+      "subtitle": "L3 • (84.0, -24.5)",
       "position": [
         83.97,
-        10.0,
+        10,
         -24.51
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4114,16 +4355,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-37",
       "floorId": "L3",
       "name": "HEMODIALISIS",
-      "subtitle": "L3 \u2022 (92.0, -23.6)",
+      "subtitle": "L3 • (92.0, -23.6)",
       "position": [
         92.02,
-        10.0,
+        10,
         -23.65
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4131,16 +4373,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-38",
       "floorId": "L3",
       "name": "TANGGA DARURAT JAN",
-      "subtitle": "L3 \u2022 (13.4, -23.6)",
+      "subtitle": "L3 • (13.4, -23.6)",
       "position": [
         13.36,
-        10.0,
+        10,
         -23.56
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4148,16 +4391,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-39",
       "floorId": "L3",
       "name": "KORIDOR BERSIH",
-      "subtitle": "L3 \u2022 (36.0, -22.0)",
+      "subtitle": "L3 • (36.0, -22.0)",
       "position": [
         36.03,
-        10.0,
+        10,
         -22.02
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4165,16 +4409,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-40",
       "floorId": "L3",
       "name": "R. PANEL",
-      "subtitle": "L3 \u2022 (68.9, -20.5)",
+      "subtitle": "L3 • (68.9, -20.5)",
       "position": [
         68.94,
-        10.0,
+        10,
         -20.48
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4182,16 +4427,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-41",
       "floorId": "L3",
       "name": "TOILET",
-      "subtitle": "L3 \u2022 (93.7, -19.9)",
+      "subtitle": "L3 • (93.7, -19.9)",
       "position": [
         93.68,
-        10.0,
+        10,
         -19.89
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4199,16 +4445,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-42",
       "floorId": "L3",
       "name": "NS",
-      "subtitle": "L3 \u2022 (79.5, -19.9)",
+      "subtitle": "L3 • (79.5, -19.9)",
       "position": [
         79.49,
-        10.0,
+        10,
         -19.87
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4216,16 +4463,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-43",
       "floorId": "L3",
       "name": "DIF.",
-      "subtitle": "L3 \u2022 (93.6, -19.2)",
+      "subtitle": "L3 • (93.6, -19.2)",
       "position": [
         93.64,
-        10.0,
+        10,
         -19.23
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4233,16 +4481,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-44",
       "floorId": "L3",
       "name": "R.BMHP",
-      "subtitle": "L3 \u2022 (87.8, -19.1)",
+      "subtitle": "L3 • (87.8, -19.1)",
       "position": [
         87.85,
-        10.0,
+        10,
         -19.15
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4250,16 +4499,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-45",
       "floorId": "L3",
       "name": "NS",
-      "subtitle": "L3 \u2022 (90.5, -19.1)",
+      "subtitle": "L3 • (90.5, -19.1)",
       "position": [
         90.45,
-        10.0,
+        10,
         -19.1
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4267,16 +4517,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-46",
       "floorId": "L3",
       "name": "R. TROLI BERSIH",
-      "subtitle": "L3 \u2022 (22.8, -19.0)",
+      "subtitle": "L3 • (22.8, -19.0)",
       "position": [
         22.78,
-        10.0,
+        10,
         -19.04
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4284,16 +4535,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-47",
       "floorId": "L3",
       "name": "R. CUCI TROLI",
-      "subtitle": "L3 \u2022 (20.2, -18.9)",
+      "subtitle": "L3 • (20.2, -18.9)",
       "position": [
         20.23,
-        10.0,
+        10,
         -18.88
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4301,16 +4553,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-48",
       "floorId": "L3",
       "name": "R. DISTRIBUSI",
-      "subtitle": "L3 \u2022 (29.0, -18.6)",
+      "subtitle": "L3 • (29.0, -18.6)",
       "position": [
-        29.0,
-        10.0,
+        29,
+        10,
         -18.64
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4318,16 +4571,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-49",
       "floorId": "L3",
       "name": "LOUNGE",
-      "subtitle": "L3 \u2022 (54.5, -18.6)",
+      "subtitle": "L3 • (54.5, -18.6)",
       "position": [
         54.52,
-        10.0,
+        10,
         -18.58
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4335,16 +4589,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-50",
       "floorId": "L3",
       "name": "PANTRY R.GANTI R.GANTI",
-      "subtitle": "L3 \u2022 (47.6, -18.6)",
+      "subtitle": "L3 • (47.6, -18.6)",
       "position": [
         47.57,
-        10.0,
+        10,
         -18.55
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4352,16 +4607,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-51",
       "floorId": "L3",
       "name": "R. KONSUL",
-      "subtitle": "L3 \u2022 (58.7, -18.4)",
+      "subtitle": "L3 • (58.7, -18.4)",
       "position": [
         58.73,
-        10.0,
+        10,
         -18.39
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4369,16 +4625,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-52",
       "floorId": "L3",
       "name": "R. AKSES",
-      "subtitle": "L3 \u2022 (39.3, -18.0)",
+      "subtitle": "L3 • (39.3, -18.0)",
       "position": [
         39.27,
-        10.0,
+        10,
         -17.99
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4386,16 +4643,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-53",
       "floorId": "L3",
       "name": "R. GANTI",
-      "subtitle": "L3 \u2022 (25.5, -17.8)",
+      "subtitle": "L3 • (25.5, -17.8)",
       "position": [
         25.46,
-        10.0,
+        10,
         -17.77
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4403,16 +4661,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-54",
       "floorId": "L3",
       "name": "STERIL",
-      "subtitle": "L3 \u2022 (28.9, -17.7)",
+      "subtitle": "L3 • (28.9, -17.7)",
       "position": [
         28.95,
-        10.0,
+        10,
         -17.66
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4420,16 +4679,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-55",
       "floorId": "L3",
       "name": "KLINIK CAPD",
-      "subtitle": "L3 \u2022 (83.3, -16.3)",
+      "subtitle": "L3 • (83.3, -16.3)",
       "position": [
         83.26,
-        10.0,
+        10,
         -16.33
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4437,16 +4697,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-56",
       "floorId": "L3",
       "name": "R. AHU",
-      "subtitle": "L3 \u2022 (34.8, -16.1)",
+      "subtitle": "L3 • (34.8, -16.1)",
       "position": [
         34.79,
-        10.0,
+        10,
         -16.09
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4454,33 +4715,35 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-57",
       "floorId": "L3",
       "name": "R. KA INS",
-      "subtitle": "L3 \u2022 (21.0, -16.0)",
+      "subtitle": "L3 • (21.0, -16.0)",
       "position": [
-        21.0,
-        10.0,
-        -16.0
+        21,
+        10,
+        -16
       ],
       "pano": "L3_koridor-steril.jpg",
       "initialView": {
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-58",
       "floorId": "L3",
       "name": "R. KA INS",
-      "subtitle": "L3 \u2022 (87.9, -15.3)",
+      "subtitle": "L3 • (87.9, -15.3)",
       "position": [
         87.89,
-        10.0,
+        10,
         -15.34
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4488,16 +4751,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-59",
       "floorId": "L3",
       "name": "GUDANG STERIL",
-      "subtitle": "L3 \u2022 (27.9, -14.5)",
+      "subtitle": "L3 • (27.9, -14.5)",
       "position": [
         27.89,
-        10.0,
+        10,
         -14.51
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4505,16 +4769,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-60",
       "floorId": "L3",
       "name": "R. PETUGAS",
-      "subtitle": "L3 \u2022 (56.0, -14.2)",
+      "subtitle": "L3 • (56.0, -14.2)",
       "position": [
         56.02,
-        10.0,
+        10,
         -14.25
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4522,16 +4787,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-61",
       "floorId": "L3",
       "name": "R. FARMASI LAB JAN R. ALAT",
-      "subtitle": "L3 \u2022 (40.5, -14.2)",
+      "subtitle": "L3 • (40.5, -14.2)",
       "position": [
         40.55,
-        10.0,
+        10,
         -14.23
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4539,16 +4805,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-62",
       "floorId": "L3",
       "name": "R. KA",
-      "subtitle": "L3 \u2022 (51.1, -14.2)",
+      "subtitle": "L3 • (51.1, -14.2)",
       "position": [
         51.11,
-        10.0,
+        10,
         -14.15
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4556,16 +4823,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-63",
       "floorId": "L3",
       "name": "R. EQUIPMENT R.LINEN & ALAT",
-      "subtitle": "L3 \u2022 (44.7, -14.1)",
+      "subtitle": "L3 • (44.7, -14.1)",
       "position": [
         44.68,
-        10.0,
+        10,
         -14.08
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4573,16 +4841,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-64",
       "floorId": "L3",
       "name": "AL",
-      "subtitle": "L3 \u2022 (49.0, -13.8)",
+      "subtitle": "L3 • (49.0, -13.8)",
       "position": [
         48.97,
-        10.0,
+        10,
         -13.83
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4590,16 +4859,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-65",
       "floorId": "L3",
       "name": "STERIL",
-      "subtitle": "L3 \u2022 (32.3, -13.8)",
+      "subtitle": "L3 • (32.3, -13.8)",
       "position": [
         32.34,
-        10.0,
+        10,
         -13.81
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4607,16 +4877,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-66",
       "floorId": "L3",
       "name": "INS",
-      "subtitle": "L3 \u2022 (51.1, -13.5)",
+      "subtitle": "L3 • (51.1, -13.5)",
       "position": [
         51.11,
-        10.0,
+        10,
         -13.5
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4624,16 +4895,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-67",
       "floorId": "L3",
       "name": "R. PETUGAS",
-      "subtitle": "L3 \u2022 (20.3, -12.9)",
+      "subtitle": "L3 • (20.3, -12.9)",
       "position": [
         20.28,
-        10.0,
+        10,
         -12.86
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4641,16 +4913,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-68",
       "floorId": "L3",
       "name": "R.TINDAKAN",
-      "subtitle": "L3 \u2022 (83.5, -12.5)",
+      "subtitle": "L3 • (83.5, -12.5)",
       "position": [
         83.53,
-        10.0,
+        10,
         -12.46
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4658,16 +4931,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-69",
       "floorId": "L3",
       "name": "KORIDOR MEDIS",
-      "subtitle": "L3 \u2022 (43.6, -11.4)",
+      "subtitle": "L3 • (43.6, -11.4)",
       "position": [
         43.63,
-        10.0,
+        10,
         -11.41
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4675,16 +4949,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-70",
       "floorId": "L3",
       "name": "R. PLASMAAIR",
-      "subtitle": "L3 \u2022 (25.3, -11.4)",
+      "subtitle": "L3 • (25.3, -11.4)",
       "position": [
         25.27,
-        10.0,
+        10,
         -11.4
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4692,33 +4967,35 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-71",
       "floorId": "L3",
       "name": "(AIR LOCK EMERGENCY)",
-      "subtitle": "L3 \u2022 (58.5, -11.0)",
+      "subtitle": "L3 • (58.5, -11.0)",
       "position": [
         58.54,
-        10.0,
-        -11.0
+        10,
+        -11
       ],
       "pano": "L3_koridor-steril.jpg",
       "initialView": {
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-72",
       "floorId": "L3",
       "name": "LOCK",
-      "subtitle": "L3 \u2022 (26.6, -11.0)",
+      "subtitle": "L3 • (26.6, -11.0)",
       "position": [
         26.56,
-        10.0,
+        10,
         -10.97
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4726,16 +5003,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-73",
       "floorId": "L3",
       "name": "SCRUB STATION",
-      "subtitle": "L3 \u2022 (33.0, -10.9)",
+      "subtitle": "L3 • (33.0, -10.9)",
       "position": [
         33.03,
-        10.0,
+        10,
         -10.92
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4743,16 +5021,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-74",
       "floorId": "L3",
       "name": "LOUNGE PETUGAS",
-      "subtitle": "L3 \u2022 (22.7, -10.7)",
+      "subtitle": "L3 • (22.7, -10.7)",
       "position": [
         22.69,
-        10.0,
+        10,
         -10.69
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4760,16 +5039,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-75",
       "floorId": "L3",
       "name": "INFORMATION DESK",
-      "subtitle": "L3 \u2022 (61.6, -9.6)",
+      "subtitle": "L3 • (61.6, -9.6)",
       "position": [
         61.6,
-        10.0,
+        10,
         -9.62
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4777,16 +5057,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-76",
       "floorId": "L3",
       "name": "LOUNGE PETUGAS",
-      "subtitle": "L3 \u2022 (20.4, -9.3)",
+      "subtitle": "L3 • (20.4, -9.3)",
       "position": [
         20.4,
-        10.0,
+        10,
         -9.29
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4794,16 +5075,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-77",
       "floorId": "L3",
       "name": "R. STERILISASI",
-      "subtitle": "L3 \u2022 (27.6, -9.1)",
+      "subtitle": "L3 • (27.6, -9.1)",
       "position": [
         27.57,
-        10.0,
+        10,
         -9.1
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4811,16 +5093,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-78",
       "floorId": "L3",
       "name": "SCRUB STATION",
-      "subtitle": "L3 \u2022 (47.0, -8.8)",
+      "subtitle": "L3 • (47.0, -8.8)",
       "position": [
         47.02,
-        10.0,
+        10,
         -8.83
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4828,16 +5111,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-79",
       "floorId": "L3",
       "name": "R. PENGEMASAN",
-      "subtitle": "L3 \u2022 (27.5, -6.7)",
+      "subtitle": "L3 • (27.5, -6.7)",
       "position": [
         27.46,
-        10.0,
+        10,
         -6.73
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4845,16 +5129,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-80",
       "floorId": "L3",
       "name": "SPOEL",
-      "subtitle": "L3 \u2022 (20.3, -6.4)",
+      "subtitle": "L3 • (20.3, -6.4)",
       "position": [
         20.29,
-        10.0,
+        10,
         -6.42
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4862,16 +5147,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-81",
       "floorId": "L3",
       "name": "NS PRE OP POST OP",
-      "subtitle": "L3 \u2022 (53.3, -6.4)",
+      "subtitle": "L3 • (53.3, -6.4)",
       "position": [
         53.31,
-        10.0,
+        10,
         -6.36
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4879,16 +5165,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-82",
       "floorId": "L3",
       "name": "HOEK",
-      "subtitle": "L3 \u2022 (20.3, -5.8)",
+      "subtitle": "L3 • (20.3, -5.8)",
       "position": [
         20.26,
-        10.0,
+        10,
         -5.77
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4896,16 +5183,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-83",
       "floorId": "L3",
       "name": "R. PETUGAS",
-      "subtitle": "L3 \u2022 (61.7, -5.1)",
+      "subtitle": "L3 • (61.7, -5.1)",
       "position": [
         61.72,
-        10.0,
+        10,
         -5.13
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4913,16 +5201,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-84",
       "floorId": "L3",
       "name": "R.TRAFO",
-      "subtitle": "L3 \u2022 (46.9, -4.5)",
+      "subtitle": "L3 • (46.9, -4.5)",
       "position": [
         46.94,
-        10.0,
+        10,
         -4.49
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4930,16 +5219,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-85",
       "floorId": "L3",
       "name": "R. DEKONTAMINASI R.OK 2 R.OK 1",
-      "subtitle": "L3 \u2022 (34.9, -3.6)",
+      "subtitle": "L3 • (34.9, -3.6)",
       "position": [
         34.87,
-        10.0,
+        10,
         -3.6
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4947,16 +5237,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-86",
       "floorId": "L3",
       "name": "R. GANTI",
-      "subtitle": "L3 \u2022 (20.9, -3.5)",
+      "subtitle": "L3 • (20.9, -3.5)",
       "position": [
         20.87,
-        10.0,
+        10,
         -3.45
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4964,16 +5255,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-87",
       "floorId": "L3",
       "name": "R. ADM & PEMILAHAN",
-      "subtitle": "L3 \u2022 (24.3, -3.4)",
+      "subtitle": "L3 • (24.3, -3.4)",
       "position": [
         24.34,
-        10.0,
+        10,
         -3.37
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4981,16 +5273,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-88",
       "floorId": "L3",
       "name": "TRANSFER BAY (AIR LOCK INTERLOCKING)",
-      "subtitle": "L3 \u2022 (59.3, -1.7)",
+      "subtitle": "L3 • (59.3, -1.7)",
       "position": [
         59.29,
-        10.0,
+        10,
         -1.72
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -4998,16 +5291,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-89",
       "floorId": "L3",
       "name": "KORIDOR",
-      "subtitle": "L3 \u2022 (27.8, -1.1)",
+      "subtitle": "L3 • (27.8, -1.1)",
       "position": [
         27.84,
-        10.0,
+        10,
         -1.08
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -5015,16 +5309,17 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "l3-90",
       "floorId": "L3",
       "name": "KOTOR",
-      "subtitle": "L3 \u2022 (27.8, -0.4)",
+      "subtitle": "L3 • (27.8, -0.4)",
       "position": [
         27.81,
-        10.0,
+        10,
         -0.43
       ],
       "pano": "L3_koridor-steril.jpg",
@@ -5032,13 +5327,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "roof-1",
       "floorId": "ROOF",
       "name": "TANGGA KEBAKARAN",
-      "subtitle": "ROOF \u2022 (77.2, -52.9)",
+      "subtitle": "ROOF • (77.2, -52.9)",
       "position": [
         77.16,
         15.2,
@@ -5049,13 +5345,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "roof-2",
       "floorId": "ROOF",
       "name": "DAK ATAP",
-      "subtitle": "ROOF \u2022 (86.3, -37.8)",
+      "subtitle": "ROOF • (86.3, -37.8)",
       "position": [
         86.3,
         15.2,
@@ -5066,13 +5363,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "roof-3",
       "floorId": "ROOF",
       "name": "R. RO",
-      "subtitle": "ROOF \u2022 (79.5, -33.1)",
+      "subtitle": "ROOF • (79.5, -33.1)",
       "position": [
         79.53,
         15.2,
@@ -5083,13 +5381,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "roof-4",
       "floorId": "ROOF",
       "name": "TANGGA KEBAKARAN",
-      "subtitle": "ROOF \u2022 (11.5, -23.7)",
+      "subtitle": "ROOF • (11.5, -23.7)",
       "position": [
         11.46,
         15.2,
@@ -5100,13 +5399,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "roof-5",
       "floorId": "ROOF",
       "name": "R. PANEL",
-      "subtitle": "ROOF \u2022 (67.1, -20.6)",
+      "subtitle": "ROOF • (67.1, -20.6)",
       "position": [
         67.11,
         15.2,
@@ -5117,13 +5417,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "roof-6",
       "floorId": "ROOF",
       "name": "RUANG DUCTING",
-      "subtitle": "ROOF \u2022 (53.8, -17.8)",
+      "subtitle": "ROOF • (53.8, -17.8)",
       "position": [
         53.79,
         15.2,
@@ -5134,13 +5435,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "roof-7",
       "floorId": "ROOF",
       "name": "DAK ATAP",
-      "subtitle": "ROOF \u2022 (78.3, -15.5)",
+      "subtitle": "ROOF • (78.3, -15.5)",
       "position": [
         78.26,
         15.2,
@@ -5151,13 +5453,14 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     },
     {
       "id": "roof-8",
       "floorId": "ROOF",
       "name": "DAK ATAP",
-      "subtitle": "ROOF \u2022 (42.1, -9.2)",
+      "subtitle": "ROOF • (42.1, -9.2)",
       "position": [
         42.11,
         15.2,
@@ -5168,7 +5471,8 @@
         "yaw": 0,
         "pitch": 0
       },
-      "links": []
+      "links": [],
+      "published": false
     }
   ]
 }

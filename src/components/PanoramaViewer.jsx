@@ -4,12 +4,15 @@ import gsap from 'gsap';
 import { Navigation } from 'lucide-react';
 import { TOUR_CONFIG } from '../config/tourConfig';
 import { assetUrl } from '../utils/gltfLoader';
+import { getPanoBlobUrl } from '../utils/panoStorage';
 
 export default function PanoramaViewer({
   room,
   allRooms,
   gyroEnabled,
+  isEditMode,
   onNavigateRoom,
+  onUpdateLinkAngle,
   onViewChange,
   onLoadingChange,
 }) {
@@ -30,8 +33,20 @@ export default function PanoramaViewer({
   });
   gyroRef.current.enabled = gyroEnabled;
 
-  const callbacksRef = useRef({ onNavigateRoom, onViewChange, onLoadingChange });
-  callbacksRef.current = { onNavigateRoom, onViewChange, onLoadingChange };
+  const callbacksRef = useRef({
+    onNavigateRoom,
+    onUpdateLinkAngle,
+    onViewChange,
+    onLoadingChange,
+  });
+  callbacksRef.current = {
+    onNavigateRoom,
+    onUpdateLinkAngle,
+    onViewChange,
+    onLoadingChange,
+  };
+
+  const dragNavRef = useRef(null);
 
   const roomRef = useRef({ room, allRooms });
   roomRef.current = { room, allRooms };
@@ -162,10 +177,47 @@ export default function PanoramaViewer({
     };
 
     const dom = renderer.domElement;
+    const raycaster = new THREE.Raycaster();
+    const onNavWindowMove = (e) => {
+      const drag = dragNavRef.current;
+      if (!drag || e.pointerId !== drag.pointerId) return;
+      const dist = Math.hypot(e.clientX - drag.startX, e.clientY - drag.startY);
+      if (!drag.active && dist > 6) {
+        drag.active = true;
+      }
+      if (drag.active && roomRef.current.room) {
+        const rect = dom.getBoundingClientRect();
+        const ndc = new THREE.Vector2(
+          ((e.clientX - rect.left) / rect.width) * 2 - 1,
+          -((e.clientY - rect.top) / rect.height) * 2 + 1
+        );
+        raycaster.setFromCamera(ndc, camera);
+        const dir = raycaster.ray.direction;
+        const yaw = THREE.MathUtils.radToDeg(Math.atan2(dir.x, -dir.z));
+        const pitch = THREE.MathUtils.radToDeg(Math.asin(THREE.MathUtils.clamp(dir.y, -1, 1)));
+        callbacksRef.current.onUpdateLinkAngle?.(roomRef.current.room.id, drag.targetId, {
+          yaw: Math.round(yaw * 10) / 10,
+          pitch: Math.round(pitch * 10) / 10,
+        });
+      }
+    };
+
+    const onNavWindowUp = (e) => {
+      const drag = dragNavRef.current;
+      if (!drag || e.pointerId !== drag.pointerId) return;
+      dragNavRef.current = null;
+      if (!drag.active) {
+        callbacksRef.current.onNavigateRoom?.(drag.targetId);
+      }
+    };
+
     dom.addEventListener('pointerdown', onPointerDown);
     window.addEventListener('pointermove', onPointerMove);
     window.addEventListener('pointerup', onPointerUp);
     window.addEventListener('pointercancel', onPointerUp);
+    window.addEventListener('pointermove', onNavWindowMove);
+    window.addEventListener('pointerup', onNavWindowUp);
+    window.addEventListener('pointercancel', onNavWindowUp);
     dom.addEventListener('wheel', onWheel, { passive: false });
 
     const onResize = () => {
@@ -211,11 +263,25 @@ export default function PanoramaViewer({
           .map((targetId) => roomsList.find((r) => r.id === targetId))
           .filter(Boolean)
           .map((target) => {
-            const dx = target.position[0] - curRoom.position[0];
-            const dz = target.position[2] - curRoom.position[2];
-            const angle = Math.atan2(dx, -dz);
+            const customAngle = curRoom.linkAngles?.[target.id];
+            let yawRad;
+            let pitchRad;
+            if (customAngle) {
+              yawRad = THREE.MathUtils.degToRad(customAngle.yaw || 0);
+              pitchRad = THREE.MathUtils.degToRad(customAngle.pitch || 0);
+            } else {
+              const dx = target.position[0] - curRoom.position[0];
+              const dz = target.position[2] - curRoom.position[2];
+              yawRad = Math.atan2(dx, -dz);
+              pitchRad = THREE.MathUtils.degToRad(-6);
+            }
             const dist = 120;
-            projVec.set(Math.sin(angle) * dist, -12, -Math.cos(angle) * dist);
+            const cosP = Math.cos(pitchRad);
+            projVec.set(
+              Math.sin(yawRad) * cosP * dist,
+              Math.sin(pitchRad) * dist,
+              -Math.cos(yawRad) * cosP * dist
+            );
             projVec.project(camera);
             return {
               id: target.id,
@@ -239,6 +305,9 @@ export default function PanoramaViewer({
       window.removeEventListener('pointermove', onPointerMove);
       window.removeEventListener('pointerup', onPointerUp);
       window.removeEventListener('pointercancel', onPointerUp);
+      window.removeEventListener('pointermove', onNavWindowMove);
+      window.removeEventListener('pointerup', onNavWindowUp);
+      window.removeEventListener('pointercancel', onNavWindowUp);
       dom.removeEventListener('wheel', onWheel);
       geo.dispose();
       matA.dispose();
@@ -330,12 +399,8 @@ export default function PanoramaViewer({
       callbacksRef.current.onLoadingChange?.(false);
     };
 
-    const loadTextureViaFetch = async (url) => {
-      const res = await fetch(url);
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const blob = await res.blob();
-      const objUrl = URL.createObjectURL(blob);
-      return new Promise((resolve, reject) => {
+    const loadTextureFromObjUrl = (objUrl) =>
+      new Promise((resolve, reject) => {
         eng.textureLoader.load(
           objUrl,
           (tex) => {
@@ -349,9 +414,28 @@ export default function PanoramaViewer({
           }
         );
       });
+
+    const loadTextureViaFetch = async (url) => {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const blob = await res.blob();
+      const objUrl = URL.createObjectURL(blob);
+      return loadTextureFromObjUrl(objUrl);
     };
 
     (async () => {
+      try {
+        // Cek draf foto di IndexedDB terlebih dahulu agar bisa pratinjau tanpa commit
+        const idbUrl = await getPanoBlobUrl(room.pano, isMobile);
+        if (idbUrl) {
+          const tex = await loadTextureFromObjUrl(idbUrl);
+          applyTexture(tex);
+          return;
+        }
+      } catch {
+        // fallback to static asset
+      }
+
       try {
         const tex = await loadTextureViaFetch(primaryUrl);
         applyTexture(tex);
@@ -372,7 +456,7 @@ export default function PanoramaViewer({
     return () => {
       cancelled = true;
     };
-  }, [room]);
+  }, [room?.id, room?.pano]);
 
   return (
     <>
@@ -385,8 +469,30 @@ export default function PanoramaViewer({
                 key={pin.id}
                 type="button"
                 className="hotspot-pin"
-                style={{ left: `${pin.x}px`, top: `${pin.y}px` }}
-                onClick={() => onNavigateRoom(pin.id)}
+                style={{
+                  left: `${pin.x}px`,
+                  top: `${pin.y}px`,
+                  cursor: isEditMode ? 'grab' : 'pointer',
+                  touchAction: isEditMode ? 'none' : 'auto',
+                }}
+                title={isEditMode ? 'Klik untuk pindah ruangan, atau seret untuk atur posisi penanda' : pin.name}
+                onPointerDown={(e) => {
+                  if (isEditMode) {
+                    e.stopPropagation();
+                    dragNavRef.current = {
+                      targetId: pin.id,
+                      pointerId: e.pointerId,
+                      startX: e.clientX,
+                      startY: e.clientY,
+                      active: false,
+                    };
+                  }
+                }}
+                onClick={() => {
+                  if (!isEditMode) {
+                    onNavigateRoom(pin.id);
+                  }
+                }}
               >
                 <span className="hotspot-dot">
                   <Navigation size={14} />

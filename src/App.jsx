@@ -10,6 +10,8 @@ import {
 } from 'lucide-react';
 import { TOUR_CONFIG } from './config/tourConfig';
 import { assetUrl } from './utils/gltfLoader';
+import { loadDraftRooms, saveDraftRooms } from './utils/panoStorage';
+import { exportTourPackageZip, importTourPackageZip } from './utils/packageZip';
 import Scene3D from './components/Scene3D';
 import PanoramaViewer from './components/PanoramaViewer';
 import HotspotEditor from './components/HotspotEditor';
@@ -24,6 +26,7 @@ export default function App() {
   const [activeRoomId, setActiveRoomId] = useState(null);
   const [selectedEditRoomId, setSelectedEditRoomId] = useState(null);
   const [isPlacingHotspot, setIsPlacingHotspot] = useState(false);
+  const [previewAsVisitor, setPreviewAsVisitor] = useState(false);
   const [currentPanoView, setCurrentPanoView] = useState({ yaw: 0, pitch: 0 });
   const [gyroEnabled, setGyroEnabled] = useState(false);
   const [loading, setLoading] = useState({ active: false, message: '' });
@@ -33,36 +36,56 @@ export default function App() {
   const DRAFT_KEY = 'phtc_tour_rooms_draft_v1';
 
   useEffect(() => {
-    if (isEditMode) {
-      const saved = localStorage.getItem(DRAFT_KEY);
-      if (saved) {
-        try {
-          const parsed = JSON.parse(saved);
-          if (Array.isArray(parsed) && parsed.length > 0) {
-            setRooms(parsed);
-            setSelectedEditRoomId(parsed[0].id);
-            return;
+    let cancelled = false;
+    async function initRooms() {
+      if (isEditMode) {
+        const idbRooms = await loadDraftRooms();
+        if (!cancelled && Array.isArray(idbRooms) && idbRooms.length > 0) {
+          setRooms(idbRooms);
+          setSelectedEditRoomId(idbRooms[0].id);
+          return;
+        }
+        const saved = localStorage.getItem(DRAFT_KEY);
+        if (saved) {
+          try {
+            const parsed = JSON.parse(saved);
+            if (!cancelled && Array.isArray(parsed) && parsed.length > 0) {
+              setRooms(parsed);
+              setSelectedEditRoomId(parsed[0].id);
+              return;
+            }
+          } catch {
+            // fallback to fetch
           }
-        } catch {
-          // fallback to fetch
         }
       }
-    }
 
-    fetch(assetUrl('/data/property.json'))
-      .then((res) => res.json())
-      .then((data) => {
-        if (Array.isArray(data.rooms)) {
+      try {
+        const res = await fetch(assetUrl('/data/property.json'));
+        const data = await res.json();
+        if (!cancelled && Array.isArray(data.rooms)) {
           setRooms(data.rooms);
           if (data.rooms[0]) setSelectedEditRoomId(data.rooms[0].id);
         }
-      })
-      .catch((err) => console.error('Gagal memuat property.json:', err));
+      } catch (err) {
+        console.error('Gagal memuat property.json:', err);
+      }
+    }
+
+    initRooms();
+    return () => {
+      cancelled = true;
+    };
   }, [isEditMode]);
 
   useEffect(() => {
     if (isEditMode && rooms.length > 0) {
-      localStorage.setItem(DRAFT_KEY, JSON.stringify(rooms));
+      saveDraftRooms(rooms);
+      try {
+        localStorage.setItem(DRAFT_KEY, JSON.stringify(rooms));
+      } catch {
+        // IndexedDB adalah penyimpanan utama; abaikan jika localStorage penuh
+      }
     }
   }, [isEditMode, rooms]);
 
@@ -130,46 +153,79 @@ export default function App() {
     }
   };
 
-  // Editor handlers
+  // Editor handlers: klik di denah saat mode Tambah Titik SELALU membuat titik baru
   const handlePlaceHotspot = (pos) => {
-    if (selectedEditRoomId) {
-      setRooms((prev) =>
-        prev.map((r) => (r.id === selectedEditRoomId ? { ...r, position: pos } : r))
-      );
-      setIsPlacingHotspot(false);
-    } else {
-      const newId = `${activeFloorId.toLowerCase()}-room-${Date.now()}`;
-      const newRoom = {
-        id: newId,
-        floorId: activeFloorId,
-        name: 'Ruangan Baru',
-        subtitle: '',
-        position: pos,
-        pano: 'L1_main-lobby.jpg',
-        initialView: { yaw: 0, pitch: 0 },
-        links: [],
-      };
-      setRooms((prev) => [...prev, newRoom]);
-      setSelectedEditRoomId(newId);
-      setIsPlacingHotspot(false);
-    }
-  };
-
-  const handleAddRoom = () => {
     const newId = `${activeFloorId.toLowerCase()}-room-${Date.now()}`;
+    const floorCount = rooms.filter((r) => r.floorId === activeFloorId).length + 1;
     const newRoom = {
       id: newId,
       floorId: activeFloorId,
-      name: `Ruang ${rooms.length + 1}`,
+      name: `Ruang ${activeFloorId} #${floorCount}`,
       subtitle: '',
-      position: [0, TOUR_CONFIG.panorama.hotspotHeight, 0],
+      position: pos,
       pano: 'L1_main-lobby.jpg',
+      published: false,
       initialView: { yaw: 0, pitch: 0 },
       links: [],
     };
     setRooms((prev) => [...prev, newRoom]);
     setSelectedEditRoomId(newId);
-    setIsPlacingHotspot(true);
+    setIsPlacingHotspot(false);
+  };
+
+  const handleAddRoom = () => {
+    if (mode !== 'floor') {
+      setMode('floor');
+    }
+    setIsPlacingHotspot((prev) => !prev);
+  };
+
+  const handleMoveRoomPosition = (id, pos) => {
+    setRooms((prev) => prev.map((r) => (r.id === id ? { ...r, position: pos } : r)));
+  };
+
+  const handleUpdateLinkAngle = (roomId, targetId, angle) => {
+    setRooms((prev) =>
+      prev.map((r) =>
+        r.id === roomId
+          ? {
+              ...r,
+              linkAngles: {
+                ...(r.linkAngles || {}),
+                [targetId]: angle,
+              },
+            }
+          : r
+      )
+    );
+  };
+
+  const handleExportPackage = async () => {
+    setLoading({ active: true, message: 'Menyiapkan paket ZIP...' });
+    try {
+      const info = await exportTourPackageZip(rooms, TOUR_CONFIG.projectTitle);
+      alert(
+        `Paket berhasil diekspor (phtc-tour-paket.zip) berisi property.json dan ${info.panoCount} foto panorama.\nEkstrak isi ZIP ke folder public/ lalu commit.`
+      );
+    } catch (err) {
+      alert(`Gagal mengekspor paket: ${err.message}`);
+    } finally {
+      setLoading({ active: false, message: '' });
+    }
+  };
+
+  const handleImportPackage = async (file) => {
+    setLoading({ active: true, message: 'Mengimpor paket ZIP...' });
+    try {
+      const res = await importTourPackageZip(file);
+      setRooms(res.rooms);
+      setSelectedEditRoomId(res.rooms[0]?.id || null);
+      alert(`Berhasil mengimpor ${res.rooms.length} titik dan ${res.importedPanosCount} foto panorama ke IndexedDB.`);
+    } catch (err) {
+      alert(`Gagal mengimpor paket ZIP: ${err.message}`);
+    } finally {
+      setLoading({ active: false, message: '' });
+    }
   };
 
   const handleUpdateRoom = (id, patch) => {
@@ -182,7 +238,17 @@ export default function App() {
         .filter((r) => r.id !== id)
         .map((r) => ({ ...r, links: (r.links || []).filter((l) => l !== id) }))
     );
-    setSelectedEditRoomId(null);
+    setSelectedEditRoomId((cur) => (cur === id ? null : cur));
+  };
+
+  const handleBulkDeleteRooms = (ids) => {
+    const idSet = new Set(ids);
+    setRooms((prev) =>
+      prev
+        .filter((r) => !idSet.has(r.id))
+        .map((r) => ({ ...r, links: (r.links || []).filter((l) => !idSet.has(l)) }))
+    );
+    setSelectedEditRoomId((cur) => (idSet.has(cur) ? null : cur));
   };
 
   const handleDownloadJson = () => {
@@ -216,8 +282,10 @@ export default function App() {
     reader.readAsText(file);
   };
 
-  const activeRoom = rooms.find((r) => r.id === activeRoomId) || null;
-  const activeFloorRooms = rooms.filter((r) => r.floorId === activeFloorId);
+  const showOnlyPublished = !isEditMode || previewAsVisitor;
+  const visibleRooms = showOnlyPublished ? rooms.filter((r) => r.published === true) : rooms;
+  const activeRoom = visibleRooms.find((r) => r.id === activeRoomId) || rooms.find((r) => r.id === activeRoomId) || null;
+  const activeFloorRooms = visibleRooms.filter((r) => r.floorId === activeFloorId);
 
   return (
     <div className="app-shell">
@@ -226,21 +294,24 @@ export default function App() {
         <Scene3D
           mode={mode}
           activeFloorId={activeFloorId}
-          rooms={rooms}
+          rooms={visibleRooms}
           selectedRoomId={selectedEditRoomId}
           isEditMode={isEditMode}
           isPlacingHotspot={isPlacingHotspot}
           onSelectFloor={handleSelectFloor}
           onSelectRoom={handleEnterRoom}
           onPlaceHotspot={handlePlaceHotspot}
+          onMoveRoomPosition={handleMoveRoomPosition}
           onLoadingChange={(active, message = '') => setLoading({ active, message })}
         />
       ) : (
         <PanoramaViewer
           room={activeRoom}
-          allRooms={rooms}
+          allRooms={visibleRooms}
           gyroEnabled={gyroEnabled}
+          isEditMode={isEditMode}
           onNavigateRoom={handleEnterRoom}
+          onUpdateLinkAngle={handleUpdateLinkAngle}
           onViewChange={setCurrentPanoView}
           onLoadingChange={(active, message = '') => setLoading({ active, message })}
         />
@@ -315,6 +386,8 @@ export default function App() {
           selectedRoomId={selectedEditRoomId}
           currentPanoView={currentPanoView}
           isPlacingHotspot={isPlacingHotspot}
+          previewAsVisitor={previewAsVisitor}
+          onTogglePreviewVisitor={() => setPreviewAsVisitor((v) => !v)}
           onTogglePlacing={() => setIsPlacingHotspot((v) => !v)}
           onSelectRoom={(id) => {
             setSelectedEditRoomId(id);
@@ -323,8 +396,11 @@ export default function App() {
           onAddRoom={handleAddRoom}
           onUpdateRoom={handleUpdateRoom}
           onDeleteRoom={handleDeleteRoom}
+          onBulkDeleteRooms={handleBulkDeleteRooms}
           onDownloadJson={handleDownloadJson}
           onUploadJson={handleUploadJson}
+          onExportPackage={handleExportPackage}
+          onImportPackage={handleImportPackage}
         />
       )}
 
