@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildingName": "Bangunan PHTC — Model Denah",
+  "buildingName": "Virtual Tour 3D — Bangunan PHTC",
   "rooms": [
     {
       "id": "l1-1",
@@ -3072,13 +3072,13 @@
         5.8,
         -18.81
       ],
-      "pano": "L2_nurse-station.jpg",
+      "pano": "L2_ranap-vip.jpg",
       "initialView": {
         "yaw": 0,
         "pitch": 0
       },
       "links": [],
-      "published": false
+      "published": true
     },
     {
       "id": "l2-66",
@@ -3432,13 +3432,13 @@
         5.8,
         -4.86
       ],
-      "pano": "L2_nurse-station.jpg",
+      "pano": "L2_ranap-vvip.jpg",
       "initialView": {
         "yaw": 0,
         "pitch": 0
       },
       "links": [],
-      "published": false
+      "published": true
     },
     {
       "id": "l2-86",
@@ -3594,13 +3594,13 @@
         5.8,
         -3.03
       ],
-      "pano": "L2_nurse-station.jpg",
+      "pano": "L2_kris.jpg",
       "initialView": {
         "yaw": 0,
         "pitch": 0
       },
       "links": [],
-      "published": false
+      "published": true
     },
     {
       "id": "l2-95",
@@ -5473,6 +5473,24 @@
       },
       "links": [],
       "published": false
+    },
+    {
+      "id": "l1-room-1798792351272",
+      "floorId": "L1",
+      "name": "Lobby IGD",
+      "subtitle": "",
+      "position": [
+        28.09,
+        1.6,
+        -11.11
+      ],
+      "pano": "L1_lobby-igd.jpg",
+      "published": true,
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "links": []
     }
   ]
 }
