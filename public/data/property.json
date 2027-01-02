@@ -3054,13 +3054,13 @@
         5.8,
         -18.81
       ],
-      "pano": "L2_nurse-station.jpg",
+      "pano": "L2_ranap-vip-2.jpg",
       "initialView": {
         "yaw": 0,
         "pitch": 0
       },
       "links": [],
-      "published": false
+      "published": true
     },
     {
       "id": "l2-65",
@@ -3078,7 +3078,7 @@
         "pitch": 0
       },
       "links": [],
-      "published": true
+      "published": false
     },
     {
       "id": "l2-66",
@@ -5485,6 +5485,42 @@
         -11.11
       ],
       "pano": "L1_lobby-igd.jpg",
+      "published": true,
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "links": []
+    },
+    {
+      "id": "l1-room-1798881152674",
+      "floorId": "L1",
+      "name": "Lobby Utama",
+      "subtitle": "",
+      "position": [
+        74.93,
+        1.6,
+        -14.77
+      ],
+      "pano": "L1_lobby-utama.jpg",
+      "published": true,
+      "initialView": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "links": []
+    },
+    {
+      "id": "l3-room-1798881256207",
+      "floorId": "L3",
+      "name": "RUANG OK",
+      "subtitle": "",
+      "position": [
+        34.55,
+        10,
+        -7.03
+      ],
+      "pano": "L3_r-ok.jpg",
       "published": true,
       "initialView": {
         "yaw": 0,

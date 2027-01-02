@@ -1,0 +1,5 @@
+ketik powershell di search bar lalu masukan
+cd ..
+git add public/
+git commit -m "Update titik dan foto panorama 360"
+git push origin main
